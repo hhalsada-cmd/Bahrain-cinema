@@ -1,6 +1,5 @@
 {
  "chains": [
-  "Cineco",
   "Cinépolis",
   "Epix",
   "VOX"
@@ -23,32 +22,17 @@
   "Vox Bahrain City Centre": {
    "chain": "VOX",
    "pages": 4,
-   "shows": 372
+   "shows": 380
   },
   "Vox The Avenues": {
    "chain": "VOX",
    "pages": 4,
-   "shows": 172
-  },
-  "Cineco Seef": {
-   "chain": "Cineco",
-   "pages": 4,
-   "shows": 232
-  },
-  "Cineco Juffair": {
-   "chain": "Cineco",
-   "pages": 4,
-   "shows": 196
-  },
-  "Cineco Al Hamra": {
-   "chain": "Cineco",
-   "pages": 4,
-   "shows": 16
+   "shows": 173
   },
   "Epix Dana Mall": {
    "chain": "Epix",
    "pages": 4,
-   "shows": 132
+   "shows": 165
   },
   "Epix Al Liwan": {
    "chain": "Epix",
@@ -60,9 +44,6 @@
  "found": {
   "https://elcinema.com/en/theater/3101299/": "Vox Bahrain City Centre",
   "https://elcinema.com/en/theater/3101298/": "Vox The Avenues",
-  "https://elcinema.com/en/theater/3101521/": "Cineco Seef",
-  "https://elcinema.com/en/theater/3101522/": "Cineco Juffair",
-  "https://elcinema.com/en/theater/3101524/": "Cineco Al Hamra",
   "https://elcinema.com/en/theater/3101599/": "Epix Dana Mall",
   "https://elcinema.com/en/theater/3101621/": "Epix Al Liwan"
  }
