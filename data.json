@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T04:33:18.647022+00:00",
- "checked": "2026-11-30T04:33:18.647022+00:00",
+ "updated": "2026-11-30T12:23:24.721360+00:00",
+ "checked": "2026-11-30T12:23:24.721360+00:00",
  "cinemas": [
   "Cineco Al Hamra",
   "Cineco Juffair",
@@ -26,7 +26,7 @@
   },
   "Cineco": {
    "status": "ok",
-   "shows": 144,
+   "shows": 143,
    "days": 1,
    "last_day": "2026-11-30",
    "cinemas": [
@@ -39,18 +39,18 @@
   },
   "Epix": {
    "status": "partial",
-   "shows": 28,
-   "days": 2,
-   "last_day": "2026-12-01",
+   "shows": 73,
+   "days": 3,
+   "last_day": "2026-12-02",
    "cinemas": [
     "Epix Al Liwan",
     "Epix Dana Mall"
    ],
-   "note": "45 film-days could not be loaded"
+   "note": "34 film-days could not be loaded"
   },
   "Reel": {
    "status": "ok",
-   "shows": 94,
+   "shows": 84,
    "days": 3,
    "last_day": "2026-12-02",
    "cinemas": [
@@ -60,7 +60,7 @@
   },
   "VOX": {
    "status": "fallback",
-   "shows": 321,
+   "shows": 426,
    "days": 3,
    "last_day": "2026-12-02",
    "cinemas": [
@@ -79,6 +79,990 @@
   }
  },
  "movies": [
+  {
+   "id": "fockerinlaw",
+   "title": "Focker-In-Law",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-3.jpg",
+   "lang": [
+    "English"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "indian": false,
+   "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-11-30",
+     "time": "10:15 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "12:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "2:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "4:45 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "7:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "9:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "11:45 am",
+     "exp": "Atmos",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "2:00 pm",
+     "exp": "Atmos",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "4:15 pm",
+     "exp": "Atmos",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "6:30 pm",
+     "exp": "Atmos",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "8:45 pm",
+     "exp": "Atmos",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "11:00 pm",
+     "exp": "Atmos",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "11:15 am",
+     "exp": "Diamond",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "1:30 pm",
+     "exp": "Diamond",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "3:45 pm",
+     "exp": "Diamond",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "6:00 pm",
+     "exp": "Diamond",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "8:15 pm",
+     "exp": "Diamond",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "10:30 pm",
+     "exp": "Diamond",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "6:45 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "11:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "4:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "8:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "6:10 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "11:30 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-11-30",
+     "time": "12:00 am",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-11-30",
+     "time": "4:55 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-11-30",
+     "time": "8:50 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "12:00 am",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "2:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "4:55 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "8:50 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "12:00 am",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "2:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "4:55 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "8:50 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "12:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "9:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "3:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "6:15 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "9:10 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "11:45 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "12:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "9:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "3:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "6:15 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "9:10 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "11:45 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "12:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "3:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "6:15 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:10 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:45 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "4:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "10:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "6:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "11:15 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "2:25 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "10:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "5:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "10:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "4:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "10:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "5:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "10:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    }
+   ]
+  },
   {
    "id": "hadoota",
    "title": "Hadoota",
@@ -286,7 +1270,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-11-30",
-     "time": "1:00 pm",
+     "time": "7:00 pm",
      "exp": "XL",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -294,10 +1278,10 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
+     "cinema": "Epix Al Liwan",
      "date": "2026-11-30",
-     "time": "7:00 pm",
-     "exp": "XL",
+     "time": "12:45 am",
+     "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
      "src": "direct"
@@ -417,6 +1401,156 @@
      "cinema": "Epix Dana Mall",
      "date": "2026-12-01",
      "time": "1:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "8:50 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "5:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "4:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "6:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "6:20 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "11:50 am",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "8:20 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "11:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "5:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "7:30 pm",
      "exp": "XL",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -586,7 +1720,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "12:00 pm",
+     "time": "11:30 am",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -606,7 +1740,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "2:30 pm",
+     "time": "2:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -626,7 +1760,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "5:00 pm",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -646,7 +1780,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "7:30 pm",
+     "time": "7:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -666,7 +1800,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "10:00 pm",
+     "time": "9:30 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -906,6 +2040,176 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "11:10 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:10 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "1:40 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "2:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "4:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "6:40 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:40 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "3:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:45 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "7:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "8:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "11:10 pm",
      "exp": "THEATRE",
      "book": null,
@@ -1205,810 +2509,6 @@
    ]
   },
   {
-   "id": "fockerinlaw",
-   "title": "Focker-In-Law",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-3.jpg",
-   "lang": [
-    "English"
-   ],
-   "genres": [
-    "Comedy"
-   ],
-   "indian": false,
-   "shows": [
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-11-30",
-     "time": "10:15 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "12:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "9:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "11:45 am",
-     "exp": "Atmos",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "2:00 pm",
-     "exp": "Atmos",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "4:15 pm",
-     "exp": "Atmos",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "6:30 pm",
-     "exp": "Atmos",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "8:45 pm",
-     "exp": "Atmos",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "11:00 pm",
-     "exp": "Atmos",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "11:15 am",
-     "exp": "Diamond",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "1:30 pm",
-     "exp": "Diamond",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "3:45 pm",
-     "exp": "Diamond",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "6:00 pm",
-     "exp": "Diamond",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "8:15 pm",
-     "exp": "Diamond",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "10:30 pm",
-     "exp": "Diamond",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "10:30 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "6:45 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "11:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46457/focker-in-law-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "12:00 am",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "2:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "4:55 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "8:50 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "12:00 am",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "2:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "4:55 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "8:50 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "12:00 am",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "2:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "4:55 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "8:50 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "12:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "3:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "7:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "9:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "3:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "6:15 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "9:10 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "11:45 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "12:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "3:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "7:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "9:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "3:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "6:15 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "9:10 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "11:45 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "10:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "6:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "11:15 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "2:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "10:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "5:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "10:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "10:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "5:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "10:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
    "id": "hexed",
    "title": "Hexed",
    "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-1.jpg",
@@ -2237,36 +2737,6 @@
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-11-30",
-     "time": "11:00 am",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "12:15 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "1:20 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
      "time": "3:40 pm",
      "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
@@ -2577,6 +3047,86 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "7:45 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "4:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "7:45 pm",
      "exp": "THEATRE",
      "book": null,
@@ -2871,6 +3421,36 @@
      "src": "direct"
     },
     {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "3:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1433/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "9:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1433/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "6:35 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1433/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-11-30",
@@ -2887,46 +3467,6 @@
      "time": "9:35 pm",
      "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "9:35 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "9:35 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
      "price": null,
      "src": "direct"
     },
@@ -3009,6 +3549,555 @@
      "book": null,
      "price": null,
      "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:15 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "2:50 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    }
+   ]
+  },
+  {
+   "id": "gunmaasterg9",
+   "title": "Gun Maaster G9",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-7.jpg",
+   "lang": [
+    "Hindi"
+   ],
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "2:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "11:30 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "2:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "5:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-11-30",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1391/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "2:05 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "5:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "11:20 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "2:05 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "5:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "11:20 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "2:05 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:20 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    }
+   ]
+  },
+  {
+   "id": "hailmary",
+   "title": "Hail Mary",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-19.jpg",
+   "lang": [
+    "Malayalam"
+   ],
+   "genres": [
+    "Thriller"
+   ],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-11-30",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-11-30",
+     "time": "7:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-11-30",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-11-30",
+     "time": "10:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "11:30 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "12:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "3:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "8:45 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-11-30",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-11-30",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-11-30",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "4:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1441/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "7:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1441/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "10:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1441/1/",
+     "price": null,
+     "src": "direct"
     }
    ]
   },
@@ -3078,6 +4167,46 @@
      "src": "direct"
     },
     {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "7:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1352/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-02",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1352/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "10:20 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1352/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-02",
+     "time": "5:10 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1352/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-11-30",
@@ -3101,28 +4230,8 @@
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-11-30",
-     "time": "11:15 am",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
      "time": "3:15 pm",
      "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "12:30 pm",
-     "exp": "IMAX",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
      "price": null,
      "src": "direct"
@@ -3321,7 +4430,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "11:00 am",
+     "time": "10:45 am",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3331,7 +4440,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "2:15 pm",
+     "time": "2:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3341,7 +4450,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "5:30 pm",
+     "time": "5:15 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3351,7 +4460,17 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "8:45 pm",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "11:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3431,7 +4550,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "11:00 am",
+     "time": "10:45 am",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3441,7 +4560,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "2:15 pm",
+     "time": "2:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3451,7 +4570,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "5:30 pm",
+     "time": "5:15 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3461,7 +4580,17 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "8:45 pm",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "11:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -3531,6 +4660,126 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "10:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:45 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "2:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:00 am",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "1:15 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "4:30 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "7:45 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:00 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "4:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "10:30 pm",
      "exp": "THEATRE",
      "book": null,
@@ -3686,7 +4935,9 @@
    "lang": [
     "Malayalam"
    ],
-   "genres": [],
+   "genres": [
+    "Drama"
+   ],
    "indian": true,
    "shows": [
     {
@@ -3750,399 +5001,22 @@
      "src": "direct"
     },
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-11-30",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46424/aaksamlo-oka-tara-malayalam",
-     "price": null,
-     "src": "direct"
-    }
-   ]
-  },
-  {
-   "id": "gunmaasterg9",
-   "title": "Gun Maaster G9",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-7.jpg",
-   "lang": [
-    "Hindi"
-   ],
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "indian": true,
-   "shows": [
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "11:00 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "2:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "5:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "11:30 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
      "date": "2026-11-30",
      "time": "5:30 pm",
      "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1424/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
      "date": "2026-11-30",
-     "time": "8:30 pm",
+     "time": "9:00 pm",
      "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-11-30",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46447/gun-master-g9-hindi",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "2:05 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "5:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "11:20 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "2:05 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "5:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "11:20 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
-   "id": "hailmary",
-   "title": "Hail Mary",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-19.jpg",
-   "lang": [
-    "Malayalam"
-   ],
-   "genres": [],
-   "indian": true,
-   "shows": [
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-11-30",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-11-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-11-30",
-     "time": "8:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-11-30",
-     "time": "10:00 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "11:30 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "5:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-11-30",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "12:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "3:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-11-30",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-11-30",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1424/1/",
      "price": null,
      "src": "direct"
     }
@@ -4226,6 +5100,36 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
+     "time": "10:45 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "3:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
      "time": "11:10 am",
      "exp": "Standard",
      "book": null,
@@ -4235,7 +5139,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "3:40 pm",
      "exp": "Standard",
      "book": null,
@@ -4245,7 +5149,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "8:10 pm",
      "exp": "Standard",
      "book": null,
@@ -4255,7 +5159,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "11:10 am",
      "exp": "Standard",
      "book": null,
@@ -4265,7 +5169,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "3:40 pm",
      "exp": "Standard",
      "book": null,
@@ -4275,7 +5179,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "8:10 pm",
      "exp": "Standard",
      "book": null,
@@ -4562,6 +5466,66 @@
     },
     {
      "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-11-30",
      "time": "2:20 pm",
@@ -4625,6 +5589,130 @@
      "cinema": "Vox The Avenues",
      "date": "2026-12-02",
      "time": "6:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    }
+   ]
+  },
+  {
+   "id": "grin",
+   "title": "Grin",
+   "poster": "https://images.epixcinemas.com/S3/uploads/gallery/1795512117760-p_ho00013918_1795158946649.jpg",
+   "lang": [
+    "English"
+   ],
+   "genres": [
+    "Horror"
+   ],
+   "indian": false,
+   "shows": [
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1451/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "9:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1451/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-11-30",
+     "time": "10:35 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "12:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-01",
+     "time": "8:35 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-02",
+     "time": "10:35 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -4726,68 +5814,171 @@
      "book": null,
      "price": null,
      "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "7:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
     }
    ]
   },
   {
-   "id": "omch1udhiramthebloodwood",
-   "title": "Om Ch.1 Udhiram:The Blood Wood",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/OM-CH.1-UDHIRAM-THE-BLOOD-WOOD-1.jpg",
+   "id": "iplayrocky",
+   "title": "I Play Rocky",
+   "poster": "https://images.epixcinemas.com/S3/uploads/gallery/1793711869188-i_play_rocky__official_poster.jpg",
    "lang": [
-    "Tamil"
+    "English"
    ],
-   "genres": [],
-   "indian": true,
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "indian": false,
    "shows": [
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
      "date": "2026-11-30",
-     "time": "3:30 pm",
+     "time": "3:15 pm",
      "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1379/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
      "date": "2026-11-30",
-     "time": "10:30 am",
+     "time": "8:00 pm",
      "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1379/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "4:15 pm",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-01",
+     "time": "3:15 pm",
      "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1379/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-11-30",
-     "time": "10:15 pm",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-01",
+     "time": "8:00 pm",
      "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1379/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-11-30",
-     "time": "8:45 pm",
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "12:30 pm",
      "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
      "price": null,
      "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "12:30 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
+     "time": "6:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "6:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
     }
    ]
   },
@@ -4858,6 +6049,123 @@
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46454/prempaatta-malayalam",
+     "price": null,
+     "src": "direct"
+    }
+   ]
+  },
+  {
+   "id": "travellershell",
+   "title": "Traveller’s Hell",
+   "poster": "https://images.epixcinemas.com/S3/uploads/gallery/1792417859637-ho00005785.jpg",
+   "lang": [
+    "Arabic"
+   ],
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "indian": false,
+   "shows": [
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1410/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-11-30",
+     "time": "10:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1410/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1410/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-11-30",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1410/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-11-30",
+     "time": "5:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-11-30",
+     "time": "11:05 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "5:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
+     "time": "11:05 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "5:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-02",
+     "time": "11:05 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
      "price": null,
      "src": "direct"
     }
@@ -4988,183 +6296,6 @@
    ]
   },
   {
-   "id": "grin",
-   "title": "Grin",
-   "poster": "https://media0110.elcinema.com/uploads/_150x200_07aa010b24c28b3bc8264e2c1ea9012c4fee417eac5eb7fa89a072356cbc8b65.jpg",
-   "lang": [
-    "English"
-   ],
-   "genres": [],
-   "indian": false,
-   "shows": [
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "9:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "9:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-11-30",
-     "time": "10:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "12:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-01",
-     "time": "8:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-02",
-     "time": "10:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
-   "id": "iplayrocky",
-   "title": "I Play Rocky",
-   "poster": "https://media0110.elcinema.com/uploads/_150x200_c9ce6d9b39821278ea944d97bed94516db4891bc26b095002fd247cbe8d5a80b.jpg",
-   "lang": [
-    "English"
-   ],
-   "genres": [
-    "Biography",
-    "Drama"
-   ],
-   "indian": false,
-   "shows": [
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "12:30 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "12:30 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "12:30 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
-     "time": "6:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
-     "time": "6:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
    "id": "jaheemal3abereen",
    "title": "Jaheem Al3Abereen",
    "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-15.jpg",
@@ -5270,6 +6401,26 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "7:45 pm",
      "exp": "Standard",
      "book": null,
@@ -5482,6 +6633,46 @@
     },
     {
      "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-11-30",
      "time": "3:20 pm",
@@ -5635,6 +6826,58 @@
    ]
   },
   {
+   "id": "omch1udhiramthebloodwood",
+   "title": "Om Ch.1 Udhiram:The Blood Wood",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/OM-CH.1-UDHIRAM-THE-BLOOD-WOOD-1.jpg",
+   "lang": [
+    "Tamil"
+   ],
+   "genres": [],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-11-30",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "4:15 pm",
+     "exp": "Standard",
+     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-11-30",
+     "time": "10:15 pm",
+     "exp": "Standard",
+     "book": "https://q-tickets.com/MovieDetailsList/46362/om-chapter-1-tamil",
+     "price": null,
+     "src": "direct"
+    }
+   ]
+  },
+  {
    "id": "scorpion",
    "title": "Scorpion",
    "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/11/BHRN-GUIDE-1358-11.jpg",
@@ -5680,6 +6923,36 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
+     "time": "1:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "5:40 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "10:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
      "time": "12:55 pm",
      "exp": "Standard",
      "book": null,
@@ -5689,7 +6962,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "5:25 pm",
      "exp": "Standard",
      "book": null,
@@ -5699,7 +6972,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "9:55 pm",
      "exp": "Standard",
      "book": null,
@@ -5709,7 +6982,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "12:55 pm",
      "exp": "Standard",
      "book": null,
@@ -5719,7 +6992,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "5:25 pm",
      "exp": "Standard",
      "book": null,
@@ -5729,7 +7002,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "9:55 pm",
      "exp": "Standard",
      "book": null,
@@ -5757,7 +7030,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "11:45 am",
+     "time": "11:30 am",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5767,7 +7040,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "2:20 pm",
+     "time": "2:05 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5777,7 +7050,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "5:00 pm",
+     "time": "4:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5787,7 +7060,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "7:30 pm",
+     "time": "7:15 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5797,7 +7070,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
-     "time": "10:00 pm",
+     "time": "9:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5807,7 +7080,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "11:45 am",
+     "time": "11:30 am",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5817,7 +7090,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "2:20 pm",
+     "time": "2:05 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5827,7 +7100,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "5:00 pm",
+     "time": "4:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5837,7 +7110,7 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "7:30 pm",
+     "time": "7:15 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5847,7 +7120,57 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
-     "time": "10:00 pm",
+     "time": "9:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:30 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "2:05 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "4:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "7:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "9:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -5894,6 +7217,36 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
+     "time": "10:15 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "9:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
      "time": "10:30 am",
      "exp": "Standard",
      "book": null,
@@ -5903,7 +7256,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "4:00 pm",
      "exp": "Standard",
      "book": null,
@@ -5913,7 +7266,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "9:30 pm",
      "exp": "Standard",
      "book": null,
@@ -5923,7 +7276,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "10:30 am",
      "exp": "Standard",
      "book": null,
@@ -5933,7 +7286,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "4:00 pm",
      "exp": "Standard",
      "book": null,
@@ -5943,7 +7296,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "9:30 pm",
      "exp": "Standard",
      "book": null,
@@ -5966,7 +7319,7 @@
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-11-30",
-     "time": "2:30 pm",
+     "time": "7:40 pm",
      "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
      "price": null,
@@ -5975,10 +7328,20 @@
     {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
+     "time": "2:30 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-01",
      "time": "7:40 pm",
      "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
      "price": null,
      "src": "direct"
     },
@@ -6053,6 +7416,26 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "8:55 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "8:55 pm",
      "exp": "Standard",
      "book": null,
@@ -6142,6 +7525,46 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-11-30",
+     "time": "10:45 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "6:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-11-30",
+     "time": "10:45 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-01",
      "time": "11:15 am",
      "exp": "Standard",
      "book": null,
@@ -6151,7 +7574,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "3:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6161,7 +7584,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "7:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6171,7 +7594,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6181,7 +7604,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "11:15 am",
      "exp": "Standard",
      "book": null,
@@ -6191,7 +7614,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "3:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6201,7 +7624,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "7:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6211,7 +7634,7 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6448,78 +7871,6 @@
    ]
   },
   {
-   "id": "travellershell",
-   "title": "Traveller’s Hell",
-   "poster": null,
-   "lang": [
-    "Arabic"
-   ],
-   "genres": [],
-   "indian": false,
-   "shows": [
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "5:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-11-30",
-     "time": "11:05 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-11-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "5:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-01",
-     "time": "11:05 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "5:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-02",
-     "time": "11:05 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-02",
-     "price": null,
-     "src": "direct"
-    }
-   ]
-  },
-  {
    "id": "wildwood",
    "title": "Wildwood",
    "poster": "https://media0110.elcinema.com/uploads/_150x200_e10a4beb1081e1518ca057bd34266bbae2c9f576cdaba967c0595bb0effd86cb.jpg",
@@ -6568,6 +7919,26 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:30 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "2:15 pm",
      "exp": "Standard",
      "book": null,
@@ -6643,6 +8014,36 @@
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-01",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "11:15 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
+     "time": "5:25 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-02",
      "time": "11:30 pm",
      "exp": "Standard",
      "book": null,
