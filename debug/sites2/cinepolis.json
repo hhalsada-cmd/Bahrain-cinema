@@ -103,6 +103,10 @@
    "net::ERR_FAILED"
   ],
   [
+   "https://api.cinepolisgulf.com/api/generic/country-specific-data?country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
    "https://api.cinepolisgulf.com/api/v2/home/nowshowing-v2/?country_id=4",
    "net::ERR_FAILED"
   ],
@@ -120,30 +124,6 @@
   ],
   [
    "https://api.cinepolisgulf.com/api/generic/country-specific-data?country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/generic/country-specific-data?country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/booking/quick-book?cinema_code=&date=&movie_code=&country_id=4&country_short_code=BH",
-   "net::ERR_FAILED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/generic/movie-genres?country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/v2/home/advancebooking-v2/?movie_language_id=&movie_genre_id=&country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/movies/banners/?country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/generic/movie-languages?country_id=4",
    "net::ERR_FAILED"
   ],
   [
@@ -151,15 +131,35 @@
    "net::ERR_FAILED"
   ],
   [
-   "https://api.cinepolisgulf.com/api/v2/home/nowshowing-v2/?movie_language_id=&movie_genre_id=&country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
    "https://api.cinepolisgulf.com/api/movies/cities/?country_id=4",
    "net::ERR_FAILED"
   ],
   [
+   "https://api.cinepolisgulf.com/api/v2/home/nowshowing-v2/?movie_language_id=&movie_genre_id=&country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
+   "https://api.cinepolisgulf.com/api/generic/movie-genres?country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
    "https://api.cinepolisgulf.com/api/v2/home/comingsoon-v2/?movie_language_id=&movie_genre_id=&country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
+   "https://api.cinepolisgulf.com/api/movies/banners/?country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
+   "https://api.cinepolisgulf.com/api/v2/home/advancebooking-v2/?movie_language_id=&movie_genre_id=&country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
+   "https://api.cinepolisgulf.com/api/generic/movie-languages?country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
+   "https://api.cinepolisgulf.com/api/booking/quick-book?cinema_code=&date=&movie_code=&country_id=4&country_short_code=BH",
    "net::ERR_FAILED"
   ],
   [
@@ -171,15 +171,11 @@
    "net::ERR_FAILED"
   ],
   [
-   "https://api.cinepolisgulf.com/api/generic/country-specific-data?country_id=4",
-   "net::ERR_FAILED"
-  ],
-  [
    "https://api.cinepolisgulf.com/api/v2/home/nowshowing-v2/?country_id=4",
    "net::ERR_FAILED"
   ],
   [
-   "https://api.cinepolisgulf.com/api/generic/site-data?country_id=4",
+   "https://api.cinepolisgulf.com/api/generic/country-specific-data?country_id=4",
    "net::ERR_FAILED"
   ],
   [
@@ -187,6 +183,10 @@
    "net::ERR_FAILED"
   ],
   [
+   "https://api.cinepolisgulf.com/api/generic/site-data?country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
    "https://api.cinepolisgulf.com/api/generic/country-specific-data?country_id=4",
    "net::ERR_FAILED"
   ],
@@ -197,22 +197,22 @@
   [
    "https://pixel.sitescout.com/dmp/asyncPixelSync",
    "net::ERR_ABORTED"
-  ],
-  [
-   "https://api.cinepolisgulf.com/api/v2/home/nowshowing-v2/?country_id=4",
-   "net::ERR_FAILED"
   ],
   [
    "https://api.cinepolisgulf.com/api/v2/home/comingsoon-v2/?country_id=4",
    "net::ERR_FAILED"
   ],
   [
-   "https://pixel.sitescout.com/dmp/asyncPixelSync",
-   "net::ERR_ABORTED"
-  ],
-  [
    "https://api.cinepolisgulf.com/api/v2/home/advancebooking-v2/?country_id=4",
    "net::ERR_FAILED"
+  ],
+  [
+   "https://api.cinepolisgulf.com/api/v2/home/nowshowing-v2/?country_id=4",
+   "net::ERR_FAILED"
+  ],
+  [
+   "https://pixel.sitescout.com/dmp/asyncPixelSync",
+   "net::ERR_ABORTED"
   ]
  ]
 }
