@@ -19,26 +19,26 @@
   ]
  ],
  "theaters": {
-  "Vox Bahrain City Centre": {
-   "chain": "VOX",
-   "pages": 7,
-   "shows": 628
-  },
-  "Vox The Avenues": {
-   "chain": "VOX",
-   "pages": 1,
-   "shows": 44
-  },
   "Mukta A2": {
    "chain": "Mukta A2",
    "pages": 1,
-   "shows": 17
+   "shows": 0
+  },
+  "Vox Bahrain City Centre": {
+   "chain": "VOX",
+   "pages": 7,
+   "shows": 618
+  },
+  "Vox The Avenues": {
+   "chain": "VOX",
+   "pages": 7,
+   "shows": 294
   }
  },
  "errors": [],
  "found": {
+  "https://elcinema.com/en/theater/3101515/": "Mukta A2",
   "https://elcinema.com/en/theater/3101299/": "Vox Bahrain City Centre",
-  "https://elcinema.com/en/theater/3101298/": "Vox The Avenues",
-  "https://elcinema.com/en/theater/3101515/": "Mukta A2"
+  "https://elcinema.com/en/theater/3101298/": "Vox The Avenues"
  }
 }
