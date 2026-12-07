@@ -1,7 +1,6 @@
 {
  "chains": [
   "Cinépolis",
-  "Epix",
   "Mukta A2",
   "VOX"
  ],
@@ -20,38 +19,26 @@
   ]
  ],
  "theaters": {
-  "Mukta A2": {
-   "chain": "Mukta A2",
-   "pages": 3,
-   "shows": 75
-  },
   "Vox Bahrain City Centre": {
    "chain": "VOX",
    "pages": 3,
-   "shows": 294
+   "shows": 289
   },
   "Vox The Avenues": {
    "chain": "VOX",
    "pages": 3,
-   "shows": 141
+   "shows": 136
   },
-  "Epix Dana Mall": {
-   "chain": "Epix",
+  "Mukta A2": {
+   "chain": "Mukta A2",
    "pages": 3,
-   "shows": 119
-  },
-  "Epix Al Liwan": {
-   "chain": "Epix",
-   "pages": 3,
-   "shows": 90
+   "shows": 75
   }
  },
  "errors": [],
  "found": {
-  "https://elcinema.com/en/theater/3101515/": "Mukta A2",
   "https://elcinema.com/en/theater/3101299/": "Vox Bahrain City Centre",
   "https://elcinema.com/en/theater/3101298/": "Vox The Avenues",
-  "https://elcinema.com/en/theater/3101599/": "Epix Dana Mall",
-  "https://elcinema.com/en/theater/3101621/": "Epix Al Liwan"
+  "https://elcinema.com/en/theater/3101515/": "Mukta A2"
  }
 }
