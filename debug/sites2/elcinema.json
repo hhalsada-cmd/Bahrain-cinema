@@ -21,18 +21,18 @@
  "theaters": {
   "Vox Bahrain City Centre": {
    "chain": "VOX",
-   "pages": 3,
-   "shows": 289
+   "pages": 2,
+   "shows": 200
   },
   "Vox The Avenues": {
    "chain": "VOX",
-   "pages": 3,
-   "shows": 136
+   "pages": 2,
+   "shows": 94
   },
   "Mukta A2": {
    "chain": "Mukta A2",
-   "pages": 3,
-   "shows": 75
+   "pages": 2,
+   "shows": 50
   }
  },
  "errors": [],
