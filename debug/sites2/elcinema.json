@@ -1,7 +1,6 @@
 {
  "chains": [
   "Cinépolis",
-  "Epix",
   "VOX"
  ],
  "lists": [
@@ -21,30 +20,18 @@
  "theaters": {
   "Vox Bahrain City Centre": {
    "chain": "VOX",
-   "pages": 1,
-   "shows": 0
+   "pages": 7,
+   "shows": 604
   },
   "Vox The Avenues": {
    "chain": "VOX",
    "pages": 7,
-   "shows": 309
-  },
-  "Epix Dana Mall": {
-   "chain": "Epix",
-   "pages": 6,
-   "shows": 205
-  },
-  "Epix Al Liwan": {
-   "chain": "Epix",
-   "pages": 7,
-   "shows": 97
+   "shows": 308
   }
  },
  "errors": [],
  "found": {
   "https://elcinema.com/en/theater/3101299/": "Vox Bahrain City Centre",
-  "https://elcinema.com/en/theater/3101298/": "Vox The Avenues",
-  "https://elcinema.com/en/theater/3101599/": "Epix Dana Mall",
-  "https://elcinema.com/en/theater/3101621/": "Epix Al Liwan"
+  "https://elcinema.com/en/theater/3101298/": "Vox The Avenues"
  }
 }

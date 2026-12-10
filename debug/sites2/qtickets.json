@@ -2,9 +2,9 @@
  "pages": [
   {
    "step": "goto",
-   "arg": "https://q-tickets.com/MovieDetailsList/46424/aaksamlo-oka-tara-malayalam",
+   "arg": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
    "status": 403,
-   "url": "https://q-tickets.com/MovieDetailsList/46424/aaksamlo-oka-tara-malayalam",
+   "url": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
    "title": "403 Forbidden",
    "text": "403 Forbidden",
    "links": []
@@ -12,7 +12,7 @@
  ],
  "calls": [
   {
-   "url": "https://q-tickets.com/MovieDetailsList/46424/aaksamlo-oka-tara-malayalam",
+   "url": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
    "method": "GET",
    "status": 403,
    "type": "text/html",
