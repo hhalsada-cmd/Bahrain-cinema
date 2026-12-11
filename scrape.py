@@ -114,6 +114,7 @@ def clean_title(t):
         if p.strip().lower() in KNOWN_LANGS:
             langs.append(p.strip().title())
     t = re.sub(r"\s*\([^)]*\)", "", t).strip(" -–")
+    t = re.sub(r"\b(\w+(?:\s+\w+){0,3})\s+\1\b", r"\1", t)      # "Brand New Brand New Day" -> "Brand New Day"
     if t.isupper() and len(t) > 4:                 # "THREE WISHES FOR CINDRELLA" -> "Three Wishes For Cindrella"
         t = t.title().replace("’S", "’s").replace("'S", "'s")
     return t, langs
@@ -166,6 +167,27 @@ class Collector:
         sig = (key, cinema, row["date"], time_str, row["exp"])
         if sig not in {(s["film"], s["cinema"], s["date"], s["time"], s["exp"]) for s in self.shows[-400:]}:
             self.shows.append(row)
+
+    def merge_subtitles(self):
+        """'Jumbo' (one cinema) and 'Jumbo: A Giant Heart' (another) are the same film: merge them.
+        Only a plain title merges, and only when exactly one subtitled film shares its name."""
+        by_base = {}
+        for key, f in self.films.items():
+            parts = re.split(r"\s*:\s*|\s+[-–]\s+", f["title"], maxsplit=1)
+            if len(parts) == 2 and len(title_key(parts[0])) >= 5:
+                by_base.setdefault(title_key(parts[0]), []).append(key)
+        for key in list(self.films):
+            targets = [t for t in by_base.get(key, []) if t != key]
+            if len(targets) != 1 or key not in self.films:
+                continue
+            tgt, src = self.films[targets[0]], self.films.pop(key)
+            for s in self.shows:
+                if s["film"] == key:
+                    s["film"] = targets[0]
+            tgt["lang"] |= src["lang"]
+            tgt["genres"] |= src["genres"]
+            tgt["chains"] |= src["chains"]
+            tgt["poster"] = tgt["poster"] or src["poster"]
 
     def count(self, chain, src=None):
         return [s for s in self.shows if s["chain"] == chain and (src is None or s["src"] == src)]
@@ -444,80 +466,93 @@ def epix_exp(s):
     return exp
 
 
+def epix_rows(data):
+    rows = (data.get("Records") or {}).get("data") if isinstance(data, dict) else None
+    return rows if isinstance(rows, list) else []
+
+
 def scrape_epix(browser, col):
-    """Epix's own booking API: movie-shows/<film>?fromDate=<day> lists every show of that film."""
-    samples = {}
-    ctx = browser.new_context(user_agent=DESKTOP_UA, locale="en-US")
+    """Reads Epix the way a visitor's browser does: open the homepage (which lists the films) and
+    each film's public booking page, and read the show list that page loads for that film."""
+    samples = {"pages": []}
+    ctx = browser.new_context(user_agent=DESKTOP_UA, locale="en-US", viewport={"width": 1366, "height": 900})
+    page = ctx.new_page()
+    got = []
+    page.on("response", lambda r: got.append(r) if "api.epixcinemas.com" in r.url else None)
+
+    def settle():
+        try:
+            page.wait_for_load_state("networkidle", timeout=12000)
+        except Exception:
+            pass
+        page.wait_for_timeout(1000)
+
+    def json_of(r):
+        try:
+            return r.json() if r.status == 200 else None
+        except Exception:
+            return None
+
+    budget = Budget(9 * 60)
     try:
-        ns = ctx.request.get(f"{EPIX_API}/now-showing-movies", timeout=30000).json()
-        movies = (ns.get("Records") or {}).get("data") or []
+        page.goto(EPIX_WEB + "/", wait_until="domcontentloaded", timeout=45000)
+        settle()
+        movies = []
+        for r in got:
+            if "now-showing-movies" in r.url:
+                movies = epix_rows(json_of(r) or {})
+                if movies:
+                    break
         samples["movies"] = [{k: m.get(k) for k in ("movie_id", "content_lang_id", "movie_title", "lang_name",
                                                      "available_dates")} for m in movies]
+        if not movies:
+            raise RuntimeError("Epix homepage did not list any films")
         seen_movies, seen_shows = set(), set()
-        budget, fails_in_row = Budget(8 * 60), 0
         for m in movies:
             mid, lid = m.get("movie_id"), m.get("content_lang_id") or 1
             if mid in seen_movies:
                 continue
             seen_movies.add(mid)
+            if budget.over():
+                samples.setdefault("skipped", []).append(mid)
+                continue
             alt = (m.get("altMovieContent") or [{}])[0]
             poster = alt.get("artwork")
             genres = [g for g in (m.get("genre_name") or "").split(",") if g]
             book = f"{EPIX_WEB}/now-showing-booking/{mid}/{lid}/"
-            # Only ask for the days Epix says this film plays, within our 7-day window.
-            avail = [x.strip() for x in (m.get("available_dates") or "").split(",") if x.strip()]
-            days = [d for d in avail if TODAY.isoformat() <= d <= LAST.isoformat()] if avail else \
-                [(TODAY + datetime.timedelta(days=i)).isoformat() for i in range(DAYS_AHEAD)]
-            for day in days:
-                if budget.over() or fails_in_row >= 8:
-                    samples.setdefault("gave_up", []).append(f"{mid} {day} (stopped: "
-                                                             f"{'time limit' if budget.over() else 'Epix not answering'})")
+            got.clear()
+            try:
+                page.goto(book, wait_until="domcontentloaded", timeout=30000)
+                settle()
+            except Exception as e:
+                samples["pages"].append(f"{mid}: {e}"[:200])
+                continue
+            n = 0
+            for r in list(got):
+                if f"movie-shows/{mid}" not in r.url:      # only this film's own show list
                     continue
-                data = None
-                for attempt in range(3):                 # Epix throttles fast callers: back off and retry
-                    try:
-                        r = ctx.request.get(f"{EPIX_API}/movie-shows/{mid}?fromDate={day}", timeout=12000)
-                        body = r.text()
-                        j = json.loads(body) if body.strip().startswith("{") else None
-                        if r.status == 200 and j and isinstance(j.get("Records"), dict):
-                            data = j
-                            break
-                        samples.setdefault("bad", []).append(f"{mid} {day} try{attempt}: HTTP {r.status} {body[:160]}")
-                    except Exception as e:
-                        samples.setdefault("bad", []).append(f"{mid} {day} try{attempt}: {e}"[:220])
-                    if budget.over():
-                        break
-                    time.sleep(2 * (attempt + 1))
-                time.sleep(0.5)
-                if data is None:
-                    fails_in_row += 1
-                    samples.setdefault("gave_up", []).append(f"{mid} {day}")
-                    continue
-                fails_in_row = 0
-                rows = (data.get("Records") or {}).get("data") or []
-                if "sample" not in samples and rows:
-                    samples["sample"] = rows[:3]
-                new = 0
-                for s in rows:
+                for s in epix_rows(json_of(r) or {}):
                     if not isinstance(s, dict) or not s.get("ss_start_date") or not s.get("ss_start_show_time"):
                         continue
-                    sid = s.get("ss_id") or (s.get("cine_name"), s["ss_start_date"], s["ss_start_show_time"], s.get("screen_id"))
-                    if sid in seen_shows or s.get("ss_is_active", "Y") != "Y":
+                    if str(s.get("movie_id", mid)) != str(mid) or s.get("ss_is_active", "Y") != "Y":
+                        continue
+                    sid = s.get("ss_id") or (s.get("cine_name"), s["ss_start_date"], s["ss_start_show_time"])
+                    if sid in seen_shows:
                         continue
                     seen_shows.add(sid)
-                    new += 1
                     try:
                         d = datetime.date.fromisoformat(s["ss_start_date"][:10])
                     except ValueError:
                         continue
                     hh, mm = s["ss_start_show_time"].split(":")[:2]
-                    title = s.get("movie_title") or m.get("movie_title") or ""
-                    col.add("Epix", epix_cinema_label(s.get("cine_name")), title, d, fmt_time(hh, mm),
-                            epix_exp(s), book=book, poster=poster,
+                    col.add("Epix", epix_cinema_label(s.get("cine_name")), s.get("movie_title") or m.get("movie_title") or "",
+                            d, fmt_time(hh, mm), epix_exp(s), book=book, poster=poster,
                             langs=[s.get("lang_name") or m.get("lang_name") or ""], genres=genres)
-        missed = len(samples.get("gave_up", []))
-        report(col, "Epix", True, f"{missed} film-days could not be loaded" if missed else "",
-               partial=missed > 0)
+                    n += 1
+            samples["pages"].append(f"{mid}: {n} shows from {sum('movie-shows' in r.url for r in got)} show lists")
+        days = len({s["date"] for s in col.count("Epix")})
+        report(col, "Epix", True, "" if days >= DAYS_AHEAD else f"Epix's pages showed {days} day(s); elCinema fills the rest",
+               partial=0 < days < DAYS_AHEAD)
     except Exception as e:
         samples["error"] = traceback.format_exc()
         report(col, "Epix", False, f"Error: {str(e)[:120]}")
@@ -787,7 +822,8 @@ EL_SEEDS = {   # known elCinema pages, so the stand-in works even if its cinema 
 }
 
 
-def scrape_elcinema(browser, col, chains):
+def scrape_elcinema(browser, col, chains, covered=None):
+    covered = covered or {}
     log = {"chains": sorted(chains), "lists": [], "theaters": {}, "errors": []}
     ctx = browser.new_context(user_agent=MOBILE_UA, locale="en-US", viewport={"width": 430, "height": 932})
     page = ctx.new_page()
@@ -841,6 +877,8 @@ def scrape_elcinema(browser, col, chains):
                     langs = list(md.get("lang", []))
                     if "India" in md.get("country", []) and not any(x.lower() in INDIAN_LANGS for x in langs):
                         langs.append("Hindi")
+                    if d and d.isoformat() in covered.get(chain, set()):
+                        continue                    # the cinema's own data already covers this day
                     col.add(chain, cname, title, d, t, exp, poster=md.get("poster"), langs=langs,
                             genres=md.get("genres", []), src="elcinema")
             log["theaters"][cname] = {"chain": chain, "pages": len(pages), "shows": len(col.shows) - before}
@@ -870,12 +908,19 @@ def main():
         # Chains with no working direct scraper get elCinema, flagged as a fallback.
         need = [c for c in ("VOX", "Reel", "Cinépolis", "Cineco", "Epix", "Mukta A2")
                 if not col.count(c, "direct")]
-        if need:
-            print("elCinema stand-in for:", need)
-            scrape_elcinema(browser, col, set(need))
+        # Epix's pages may show fewer days than Epix sells; elCinema fills only the missing days.
+        epix_days = {s["date"] for s in col.count("Epix", "direct")}
+        top_up = {"Epix": epix_days} if epix_days and len(epix_days) < DAYS_AHEAD else {}
+        if need or top_up:
+            print("elCinema stand-in for:", need, "top-up:", list(top_up))
+            scrape_elcinema(browser, col, set(need) | set(top_up), covered=top_up)
+        for c in top_up:
+            n_el = len(col.count(c, "elcinema"))
+            report(col, c, True, f"Days not on {c}'s own pages filled from elCinema ({n_el} shows)" if n_el else
+                   col.health.get(c, {}).get("note", ""), partial=bool(n_el) or len(top_up[c]) < DAYS_AHEAD)
         for c in need:
-            notes = {"VOX": "VOX's website blocks GitHub's servers",
-                     "Cinépolis": "Cinépolis's Bahrain site shows no films to GitHub's servers"}
+            notes = {"VOX": "VOX's website blocks automated visitors from GitHub's servers",
+                     "Cinépolis": "Cinépolis blocks automated visitors from GitHub's servers"}
             prev = col.health.get(c, {}).get("note", "")
             report(col, c, False, notes.get(c, prev or "Direct scraper failed"))
         browser.close()
@@ -885,14 +930,17 @@ def main():
         except Exception as e:
             print("recording failed (ignored):", e)
 
-    # Indian films: an Indian language from any cinema, or shown only at Mukta A2.
+    col.merge_subtitles()
     films_out = []
     for key, f in col.films.items():
         rows = [s for s in col.shows if s["film"] == key]
         if not rows:
             continue
         langs = sorted(f["lang"])
-        indian = any(l.lower() in INDIAN_LANGS for l in langs) or f["chains"] == {"Mukta A2"}
+        # Indian = an Indian language and no English version (a Hollywood film dubbed in Hindi is not Indian),
+        # or shown only at Mukta A2.
+        low = {l.lower() for l in langs}
+        indian = (bool(low & INDIAN_LANGS) and "english" not in low) or f["chains"] == {"Mukta A2"}
         films_out.append({
             "id": key, "title": f["title"], "poster": f["poster"], "lang": langs,
             "genres": sorted(f["genres"])[:4], "indian": indian,
