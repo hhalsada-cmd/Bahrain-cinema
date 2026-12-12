@@ -1,25 +1,25 @@
 {
  "pages": [
-  "1467: 28 shows from 2 show lists",
-  "1388: 25 shows from 2 show lists",
-  "1458: 14 shows from 2 show lists",
-  "1430: 13 shows from 2 show lists",
+  "1467: 27 shows from 2 show lists",
+  "1388: 24 shows from 2 show lists",
   "1459: 12 shows from 2 show lists",
-  "1377: 10 shows from 2 show lists",
+  "1430: 11 shows from 2 show lists",
   "1376: 9 shows from 2 show lists",
-  "1468: 9 shows from 2 show lists",
-  "1352: 7 shows from 2 show lists",
+  "1468: 8 shows from 2 show lists",
+  "1377: 8 shows from 2 show lists",
+  "1470: 7 shows from 2 show lists",
   "1434: 7 shows from 2 show lists",
-  "1104: 6 shows from 2 show lists",
   "1466: 6 shows from 2 show lists",
-  "1470: 6 shows from 2 show lists",
   "1441: 4 shows from 2 show lists",
-  "1445: 4 shows from 2 show lists",
-  "1461: 21 shows from 2 show lists",
+  "1445: 3 shows from 2 show lists",
+  "1461: 20 shows from 2 show lists",
   "1471: 9 shows from 2 show lists",
-  "1469: 4 shows from 2 show lists",
-  "1431: 3 shows from 2 show lists",
+  "1104: 5 shows from 2 show lists",
+  "1431: 2 shows from 2 show lists",
+  "1469: 3 shows from 2 show lists",
+  "1458: 12 shows from 2 show lists",
   "1472: 6 shows from 2 show lists",
+  "1352: 6 shows from 2 show lists",
   "1116: 2 shows from 2 show lists",
   "1108: 118 shows from 2 show lists",
   "1446: 89 shows from 2 show lists",
@@ -42,20 +42,6 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1458,
-   "content_lang_id": 1,
-   "movie_title": "Above the Below",
-   "lang_name": "English",
-   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1430,
-   "content_lang_id": 1,
-   "movie_title": "Mayan Beyond The Shadows: Chapter 1",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
    "movie_id": 1459,
    "content_lang_id": 1,
    "movie_title": "Sophia",
@@ -63,10 +49,10 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1377,
+   "movie_id": 1430,
    "content_lang_id": 1,
-   "movie_title": "Hexed",
-   "lang_name": "English",
+   "movie_title": "Mayan Beyond The Shadows: Chapter 1",
+   "lang_name": "Malayalam",
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
@@ -84,10 +70,17 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1352,
+   "movie_id": 1377,
    "content_lang_id": 1,
-   "movie_title": " The Hunger Games: Sunrise on the Reaping",
+   "movie_title": "Hexed",
    "lang_name": "English",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1470,
+   "content_lang_id": 1,
+   "movie_title": "Mr.Bhaarath ",
+   "lang_name": "Tamil",
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
@@ -98,23 +91,9 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1104,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat",
-   "lang_name": "English",
-   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
    "movie_id": 1466,
    "content_lang_id": 1,
    "movie_title": "Makkal Kaavalan",
-   "lang_name": "Tamil",
-   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1470,
-   "content_lang_id": 1,
-   "movie_title": "Mr.Bhaarath ",
    "lang_name": "Tamil",
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
@@ -147,10 +126,10 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1469,
+   "movie_id": 1104,
    "content_lang_id": 1,
-   "movie_title": "Sankarabharanam",
-   "lang_name": "Malayalam",
+   "movie_title": " The Cat In The Hat",
+   "lang_name": "English",
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
@@ -161,9 +140,30 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
+   "movie_id": 1469,
+   "content_lang_id": 1,
+   "movie_title": "Sankarabharanam",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1458,
+   "content_lang_id": 1,
+   "movie_title": "Above the Below",
+   "lang_name": "English",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
    "movie_id": 1472,
    "content_lang_id": 1,
    "movie_title": "The Gentleman",
+   "lang_name": "English",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1352,
+   "content_lang_id": 1,
+   "movie_title": " The Hunger Games: Sunrise on the Reaping",
    "lang_name": "English",
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
