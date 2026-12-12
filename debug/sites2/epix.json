@@ -1,25 +1,25 @@
 {
  "pages": [
-  "1467: 38 shows from 2 show lists",
-  "1459: 14 shows from 2 show lists",
-  "1445: 14 shows from 2 show lists",
-  "1376: 12 shows from 2 show lists",
-  "1434: 11 shows from 2 show lists",
-  "1468: 11 shows from 2 show lists",
-  "1470: 8 shows from 2 show lists",
-  "1469: 7 shows from 2 show lists",
-  "1388: 33 shows from 2 show lists",
-  "1430: 17 shows from 2 show lists",
-  "1458: 18 shows from 2 show lists",
-  "1352: 10 shows from 2 show lists",
-  "1104: 7 shows from 2 show lists",
-  "1466: 7 shows from 2 show lists",
-  "1441: 7 shows from 2 show lists",
-  "1461: 26 shows from 2 show lists",
-  "1471: 11 shows from 2 show lists",
+  "1467: 28 shows from 2 show lists",
+  "1388: 25 shows from 2 show lists",
+  "1458: 14 shows from 2 show lists",
+  "1430: 13 shows from 2 show lists",
+  "1459: 12 shows from 2 show lists",
+  "1377: 10 shows from 2 show lists",
+  "1376: 9 shows from 2 show lists",
+  "1468: 9 shows from 2 show lists",
+  "1352: 7 shows from 2 show lists",
+  "1434: 7 shows from 2 show lists",
+  "1104: 6 shows from 2 show lists",
+  "1466: 6 shows from 2 show lists",
+  "1470: 6 shows from 2 show lists",
+  "1441: 4 shows from 2 show lists",
+  "1445: 4 shows from 2 show lists",
+  "1461: 21 shows from 2 show lists",
+  "1471: 9 shows from 2 show lists",
+  "1469: 4 shows from 2 show lists",
   "1431: 3 shows from 2 show lists",
-  "1377: 13 shows from 2 show lists",
-  "1472: 8 shows from 2 show lists",
+  "1472: 6 shows from 2 show lists",
   "1116: 2 shows from 2 show lists",
   "1108: 118 shows from 2 show lists",
   "1446: 89 shows from 2 show lists",
@@ -32,119 +32,126 @@
    "content_lang_id": 1,
    "movie_title": "As Good As Dead 2",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1459,
-   "content_lang_id": 1,
-   "movie_title": "Sophia",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1445,
-   "content_lang_id": 1,
-   "movie_title": "Maatrubhumi: May War Rest in Peace",
-   "lang_name": "Hindi",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1376,
-   "content_lang_id": 1,
-   "movie_title": "Focker-In-Law",
-   "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1434,
-   "content_lang_id": 1,
-   "movie_title": "Eetha",
-   "lang_name": "Hindi",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1468,
-   "content_lang_id": 1,
-   "movie_title": "The Odyssey (Re-release)",
-   "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1470,
-   "content_lang_id": 1,
-   "movie_title": "Mr.Bhaarath ",
-   "lang_name": "Tamil",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1469,
-   "content_lang_id": 1,
-   "movie_title": "Sankarabharanam",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1388,
    "content_lang_id": 1,
    "movie_title": "Hadoota ",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1430,
-   "content_lang_id": 1,
-   "movie_title": "Mayan Beyond The Shadows: Chapter 1",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1458,
    "content_lang_id": 1,
    "movie_title": "Above the Below",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1430,
+   "content_lang_id": 1,
+   "movie_title": "Mayan Beyond The Shadows: Chapter 1",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1459,
+   "content_lang_id": 1,
+   "movie_title": "Sophia",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1377,
+   "content_lang_id": 1,
+   "movie_title": "Hexed",
+   "lang_name": "English",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1376,
+   "content_lang_id": 1,
+   "movie_title": "Focker-In-Law",
+   "lang_name": "English",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1468,
+   "content_lang_id": 1,
+   "movie_title": "The Odyssey (Re-release)",
+   "lang_name": "English",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1352,
    "content_lang_id": 1,
    "movie_title": " The Hunger Games: Sunrise on the Reaping",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1434,
+   "content_lang_id": 1,
+   "movie_title": "Eetha",
+   "lang_name": "Hindi",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1104,
    "content_lang_id": 1,
    "movie_title": " The Cat In The Hat",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1466,
    "content_lang_id": 1,
    "movie_title": "Makkal Kaavalan",
    "lang_name": "Tamil",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1470,
+   "content_lang_id": 1,
+   "movie_title": "Mr.Bhaarath ",
+   "lang_name": "Tamil",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1441,
    "content_lang_id": 1,
    "movie_title": "Hail Mary",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1445,
+   "content_lang_id": 1,
+   "movie_title": "Maatrubhumi: May War Rest in Peace",
+   "lang_name": "Hindi",
+   "available_dates": "2026-12-12"
   },
   {
    "movie_id": 1461,
    "content_lang_id": 1,
    "movie_title": "Jumbo",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1471,
    "content_lang_id": 1,
    "movie_title": "Bury The Devil",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1469,
+   "content_lang_id": 1,
+   "movie_title": "Sankarabharanam",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1431,
@@ -154,18 +161,11 @@
    "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1377,
-   "content_lang_id": 1,
-   "movie_title": "Hexed",
-   "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
-  },
-  {
    "movie_id": 1472,
    "content_lang_id": 1,
    "movie_title": "The Gentleman",
    "lang_name": "English",
-   "available_dates": "2026-12-11,2026-12-12,2026-12-13,2026-12-14"
+   "available_dates": "2026-12-12,2026-12-13,2026-12-14"
   },
   {
    "movie_id": 1116,
