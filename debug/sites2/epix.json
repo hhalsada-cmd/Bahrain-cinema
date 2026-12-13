@@ -1,23 +1,23 @@
 {
  "pages": [
-  "1467: 18 shows from 2 show lists",
+  "1467: 17 shows from 2 show lists",
   "1388: 16 shows from 2 show lists",
-  "1461: 14 shows from 2 show lists",
-  "1459: 8 shows from 2 show lists",
+  "1459: 7 shows from 2 show lists",
   "1471: 6 shows from 2 show lists",
   "1376: 6 shows from 2 show lists",
-  "1468: 6 shows from 2 show lists",
+  "1468: 5 shows from 2 show lists",
   "1466: 4 shows from 2 show lists",
   "1434: 4 shows from 2 show lists",
-  "1104: 4 shows from 2 show lists",
   "1469: 2 shows from 2 show lists",
-  "1431: 2 shows from 2 show lists",
-  "1458: 9 shows from 2 show lists",
-  "1430: 8 shows from 2 show lists",
-  "1377: 6 shows from 2 show lists",
+  "1431: 1 shows from 2 show lists",
+  "1461: 13 shows from 2 show lists",
+  "1430: 7 shows from 2 show lists",
+  "1458: 6 shows from 2 show lists",
+  "1377: 5 shows from 2 show lists",
   "1352: 4 shows from 2 show lists",
   "1470: 4 shows from 2 show lists",
   "1472: 4 shows from 2 show lists",
+  "1104: 3 shows from 2 show lists",
   "1441: 2 shows from 2 show lists",
   "1116: 2 shows from 2 show lists",
   "1108: 118 shows from 2 show lists",
@@ -38,13 +38,6 @@
    "content_lang_id": 1,
    "movie_title": "Hadoota ",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-13,2026-12-14"
-  },
-  {
-   "movie_id": 1461,
-   "content_lang_id": 1,
-   "movie_title": "Jumbo",
-   "lang_name": "English",
    "available_dates": "2026-12-13,2026-12-14"
   },
   {
@@ -90,13 +83,6 @@
    "available_dates": "2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1104,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat",
-   "lang_name": "English",
-   "available_dates": "2026-12-13,2026-12-14"
-  },
-  {
    "movie_id": 1469,
    "content_lang_id": 1,
    "movie_title": "Sankarabharanam",
@@ -111,9 +97,9 @@
    "available_dates": "2026-12-13,2026-12-14"
   },
   {
-   "movie_id": 1458,
+   "movie_id": 1461,
    "content_lang_id": 1,
-   "movie_title": "Above the Below",
+   "movie_title": "Jumbo",
    "lang_name": "English",
    "available_dates": "2026-12-13,2026-12-14"
   },
@@ -122,6 +108,13 @@
    "content_lang_id": 1,
    "movie_title": "Mayan Beyond The Shadows: Chapter 1",
    "lang_name": "Malayalam",
+   "available_dates": "2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1458,
+   "content_lang_id": 1,
+   "movie_title": "Above the Below",
+   "lang_name": "English",
    "available_dates": "2026-12-13,2026-12-14"
   },
   {
@@ -149,6 +142,13 @@
    "movie_id": 1472,
    "content_lang_id": 1,
    "movie_title": "The Gentleman",
+   "lang_name": "English",
+   "available_dates": "2026-12-13,2026-12-14"
+  },
+  {
+   "movie_id": 1104,
+   "content_lang_id": 1,
+   "movie_title": " The Cat In The Hat",
    "lang_name": "English",
    "available_dates": "2026-12-13,2026-12-14"
   },
