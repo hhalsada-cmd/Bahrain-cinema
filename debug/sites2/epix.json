@@ -1,29 +1,29 @@
 {
  "pages": [
-  "1388: 49 shows from 2 show lists",
+  "1388: 51 shows from 2 show lists",
   "1377: 28 shows from 2 show lists",
-  "1434: 21 shows from 2 show lists",
-  "1430: 21 shows from 2 show lists",
-  "1445: 19 shows from 2 show lists",
-  "1467: 14 shows from 2 show lists",
-  "1461: 14 shows from 2 show lists",
-  "1441: 13 shows from 2 show lists",
-  "1104: 10 shows from 2 show lists",
-  "1352: 9 shows from 2 show lists",
-  "1431: 8 shows from 2 show lists",
-  "1458: 8 shows from 2 show lists",
-  "1459: 6 shows from 2 show lists",
-  "1468: 6 shows from 2 show lists",
+  "1434: 23 shows from 2 show lists",
+  "1430: 23 shows from 2 show lists",
+  "1445: 20 shows from 2 show lists",
+  "1467: 17 shows from 2 show lists",
+  "1461: 17 shows from 2 show lists",
+  "1104: 9 shows from 2 show lists",
+  "1459: 8 shows from 2 show lists",
+  "1376: 6 shows from 2 show lists",
   "1471: 6 shows from 2 show lists",
-  "1376: 5 shows from 2 show lists",
+  "1468: 6 shows from 2 show lists",
   "1472: 4 shows from 2 show lists",
-  "1466: 2 shows from 2 show lists",
-  "1470: 2 shows from 2 show lists",
-  "1469: 1 shows from 2 show lists",
-  "1116: 60 shows from 2 show lists",
-  "1108: 103 shows from 2 show lists",
-  "1446: 211 shows from 2 show lists",
-  "1475: 49 shows from 2 show lists",
+  "1466: 4 shows from 2 show lists",
+  "1470: 3 shows from 2 show lists",
+  "1469: 2 shows from 2 show lists",
+  "1116: 62 shows from 2 show lists",
+  "1352: 9 shows from 2 show lists",
+  "1431: 7 shows from 2 show lists",
+  "1458: 7 shows from 2 show lists",
+  "1108: 129 shows from 2 show lists",
+  "1446: 184 shows from 2 show lists",
+  "1475: 22 shows from 2 show lists",
+  "1441: 13 shows from 2 show lists",
   "1106: 25 shows from 2 show lists",
   "1425: 13 shows from 2 show lists"
  ],
@@ -47,21 +47,21 @@
    "content_lang_id": 1,
    "movie_title": "Eetha",
    "lang_name": "Hindi",
-   "available_dates": "2026-12-14,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+   "available_dates": "2026-12-14,2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
    "movie_id": 1430,
    "content_lang_id": 1,
    "movie_title": "Mayan Beyond The Shadows: Chapter 1",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-14,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+   "available_dates": "2026-12-14,2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
    "movie_id": 1445,
    "content_lang_id": 1,
    "movie_title": "Maatrubhumi: May War Rest in Peace",
    "lang_name": "Hindi",
-   "available_dates": "2026-12-14,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+   "available_dates": "2026-12-14,2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
    "movie_id": 1467,
@@ -78,39 +78,11 @@
    "available_dates": "2026-12-14,2026-12-15,2026-12-16"
   },
   {
-   "movie_id": 1441,
-   "content_lang_id": 1,
-   "movie_title": "Hail Mary",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-14,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
-  },
-  {
    "movie_id": 1104,
    "content_lang_id": 1,
    "movie_title": " The Cat In The Hat",
    "lang_name": "English",
    "available_dates": "2026-12-14,2026-12-15,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
-  },
-  {
-   "movie_id": 1352,
-   "content_lang_id": 1,
-   "movie_title": " The Hunger Games: Sunrise on the Reaping",
-   "lang_name": "English",
-   "available_dates": "2026-12-14,2026-12-15,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
-  },
-  {
-   "movie_id": 1431,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat (Arabic)",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-14,2026-12-15,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
-  },
-  {
-   "movie_id": 1458,
-   "content_lang_id": 1,
-   "movie_title": "Above the Below",
-   "lang_name": "English",
-   "available_dates": "2026-12-14,2026-12-15,2026-12-16"
   },
   {
    "movie_id": 1459,
@@ -120,11 +92,11 @@
    "available_dates": "2026-12-14,2026-12-15"
   },
   {
-   "movie_id": 1468,
+   "movie_id": 1376,
    "content_lang_id": 1,
-   "movie_title": "The Odyssey (Re-release)",
+   "movie_title": "Focker-In-Law",
    "lang_name": "English",
-   "available_dates": "2026-12-14,2026-12-15,2026-12-16"
+   "available_dates": "2026-12-14,2026-12-15"
   },
   {
    "movie_id": 1471,
@@ -134,11 +106,11 @@
    "available_dates": "2026-12-14,2026-12-15"
   },
   {
-   "movie_id": 1376,
+   "movie_id": 1468,
    "content_lang_id": 1,
-   "movie_title": "Focker-In-Law",
+   "movie_title": "The Odyssey (Re-release)",
    "lang_name": "English",
-   "available_dates": "2026-12-14,2026-12-15"
+   "available_dates": "2026-12-14,2026-12-15,2026-12-16"
   },
   {
    "movie_id": 1472,
@@ -152,21 +124,21 @@
    "content_lang_id": 1,
    "movie_title": "Makkal Kaavalan",
    "lang_name": "Tamil",
-   "available_dates": "2026-12-14"
+   "available_dates": "2026-12-14,2026-12-15"
   },
   {
    "movie_id": 1470,
    "content_lang_id": 1,
    "movie_title": "Mr.Bhaarath ",
    "lang_name": "Tamil",
-   "available_dates": "2026-12-14"
+   "available_dates": "2026-12-14,2026-12-15"
   },
   {
    "movie_id": 1469,
    "content_lang_id": 1,
    "movie_title": "Sankarabharanam",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-14"
+   "available_dates": "2026-12-14,2026-12-15"
   },
   {
    "movie_id": 1116,
@@ -174,6 +146,27 @@
    "movie_title": "Dune: Part Three",
    "lang_name": "English",
    "available_dates": "2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+  },
+  {
+   "movie_id": 1352,
+   "content_lang_id": 1,
+   "movie_title": " The Hunger Games: Sunrise on the Reaping",
+   "lang_name": "English",
+   "available_dates": "2026-12-14,2026-12-15,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+  },
+  {
+   "movie_id": 1431,
+   "content_lang_id": 1,
+   "movie_title": " The Cat In The Hat (Arabic)",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-15,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+  },
+  {
+   "movie_id": 1458,
+   "content_lang_id": 1,
+   "movie_title": "Above the Below",
+   "lang_name": "English",
+   "available_dates": "2026-12-14,2026-12-15,2026-12-16"
   },
   {
    "movie_id": 1108,
@@ -195,6 +188,13 @@
    "movie_title": "A Mouse Hunt For Christmas",
    "lang_name": "English",
    "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+  },
+  {
+   "movie_id": 1441,
+   "content_lang_id": 1,
+   "movie_title": "Hail Mary",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-15,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
    "movie_id": 1106,
