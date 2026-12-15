@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T12:57:41.722286+00:00",
- "checked": "2026-12-14T12:57:41.722286+00:00",
+ "updated": "2026-12-15T04:51:25.745399+00:00",
+ "checked": "2026-12-15T04:51:25.745399+00:00",
  "cinemas": [
   "Cineco Al Hamra",
   "Cineco Juffair",
@@ -16,8 +16,8 @@
  "health": {
   "Mukta A2": {
    "status": "ok",
-   "shows": 145,
-   "days": 6,
+   "shows": 127,
+   "days": 5,
    "last_day": "2026-12-19",
    "cinemas": [
     "Mukta A2 Juffair Mall"
@@ -28,7 +28,7 @@
    "status": "ok",
    "shows": 155,
    "days": 1,
-   "last_day": "2026-12-14",
+   "last_day": "2026-12-15",
    "cinemas": [
     "Cineco Al Hamra",
     "Cineco Juffair",
@@ -39,9 +39,9 @@
   },
   "Epix": {
    "status": "ok",
-   "shows": 509,
+   "shows": 533,
    "days": 7,
-   "last_day": "2026-12-20",
+   "last_day": "2026-12-21",
    "cinemas": [
     "Epix Al Liwan",
     "Epix Dana Mall"
@@ -50,9 +50,9 @@
   },
   "Reel": {
    "status": "ok",
-   "shows": 195,
+   "shows": 205,
    "days": 7,
-   "last_day": "2026-12-20",
+   "last_day": "2026-12-21",
    "cinemas": [
     "Reel Marassi Galleria"
    ],
@@ -60,9 +60,9 @@
   },
   "VOX": {
    "status": "fallback",
-   "shows": 533,
+   "shows": 413,
    "days": 7,
-   "last_day": "2026-12-20",
+   "last_day": "2026-12-21",
    "cinemas": [
     "Vox Bahrain City Centre",
     "Vox The Avenues"
@@ -93,26 +93,6 @@
    ],
    "indian": false,
    "shows": [
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "11:45 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
@@ -156,7 +136,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -166,7 +146,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -176,7 +156,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -186,7 +166,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -196,7 +176,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -206,7 +186,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -216,7 +196,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -226,7 +206,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -236,7 +216,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -246,7 +226,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -256,7 +236,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -266,7 +246,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -276,7 +256,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -286,7 +266,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -296,7 +276,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -306,7 +286,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:30 pm",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -316,7 +296,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -326,7 +306,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:30 pm",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -336,7 +316,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:30 pm",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -346,7 +326,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:30 pm",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -356,7 +336,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 pm",
      "exp": "Diamond",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -366,7 +346,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -376,7 +356,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -386,7 +366,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -396,7 +376,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -406,7 +386,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -416,7 +396,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
@@ -426,30 +406,10 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46514/above-the-below-english",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "6:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1458/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1458/1/",
      "price": null,
      "src": "direct"
     },
@@ -506,116 +466,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "12:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:10 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:10 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:15 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-15",
      "time": "12:10 pm",
      "exp": "Standard",
@@ -749,46 +599,6 @@
      "date": "2026-12-16",
      "time": "7:00 pm",
      "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "2:50 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "5:40 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "11:40 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
-     "exp": "THEATRE",
      "book": null,
      "price": null,
      "src": "elcinema"
@@ -861,7 +671,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -871,7 +681,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -881,7 +691,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -891,7 +701,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -901,7 +711,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -911,7 +721,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -921,7 +731,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -931,7 +741,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -941,7 +751,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46519/as-good-as-dead-2-english",
@@ -950,28 +760,8 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
@@ -981,108 +771,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "6:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "8:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "9:00 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "10:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "5:45 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "9:00 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "8:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
      "price": null,
@@ -1102,7 +792,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
-     "time": "8:45 pm",
+     "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
      "price": null,
@@ -1112,41 +802,51 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
-     "time": "4:15 pm",
+     "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "12:45 pm",
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
+     "time": "8:30 pm",
      "exp": "Standard",
-     "book": null,
+     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
      "price": null,
-     "src": "elcinema"
+     "src": "direct"
     },
     {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:05 pm",
-     "exp": "Standard",
-     "book": null,
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
+     "time": "9:00 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
      "price": null,
-     "src": "elcinema"
+     "src": "direct"
     },
     {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:25 pm",
-     "exp": "Standard",
-     "book": null,
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
+     "time": "5:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
      "price": null,
-     "src": "elcinema"
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
+     "time": "10:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1467/1/",
+     "price": null,
+     "src": "direct"
     },
     {
      "chain": "VOX",
@@ -1214,56 +914,6 @@
      "date": "2026-12-16",
      "time": "9:40 pm",
      "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "12:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "2:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:55 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "4:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "THEATRE",
      "book": null,
      "price": null,
      "src": "elcinema"
@@ -1356,7 +1006,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:00 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
@@ -1366,7 +1016,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
@@ -1376,7 +1026,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
@@ -1386,7 +1036,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:30 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
@@ -1396,7 +1046,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
@@ -1406,7 +1056,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
@@ -1416,90 +1066,20 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "5:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
      "date": "2026-12-15",
      "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "exp": "Standard",
+     "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-12-15",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
      "price": null,
      "src": "direct"
     },
@@ -1517,6 +1097,26 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-15",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-15",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
      "time": "6:00 pm",
      "exp": "VIP",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
@@ -1536,48 +1136,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "3:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-16",
-     "time": "10:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-16",
      "time": "2:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-16",
-     "time": "5:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1605,19 +1165,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-16",
-     "time": "7:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
-     "time": "10:30 am",
+     "time": "3:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1637,7 +1187,37 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
-     "time": "3:30 pm",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-16",
+     "time": "10:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-16",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-16",
+     "time": "5:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1655,9 +1235,19 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-17",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-17",
-     "time": "10:30 pm",
+     "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1677,47 +1267,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-17",
-     "time": "5:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-17",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "11:45 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-18",
-     "time": "5:30 pm",
+     "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1745,9 +1295,59 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-18",
+     "time": "5:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "11:45 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-19",
+     "time": "5:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-19",
      "time": "5:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-19",
+     "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1775,19 +1375,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-19",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-19",
-     "time": "5:30 pm",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "5:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1797,7 +1387,17 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-20",
-     "time": "5:30 pm",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "11:45 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1817,7 +1417,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-20",
-     "time": "10:30 pm",
+     "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
@@ -1826,7 +1426,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "time": "5:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
@@ -1836,7 +1436,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "time": "11:45 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
@@ -1844,72 +1444,32 @@
      "src": "direct"
     },
     {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "5:40 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "4:45 pm",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "10:30 pm",
      "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "6:10 pm",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "8:00 pm",
      "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
      "src": "direct"
     },
     {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "8:45 pm",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "5:30 pm",
      "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "10:45 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "12:15 am",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
      "src": "direct"
     },
@@ -1992,96 +1552,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-15",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:45 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -2208,106 +1678,6 @@
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-16",
      "time": "10:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "2:45 pm",
-     "exp": "MAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "5:15 pm",
-     "exp": "MAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "MAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "10:15 pm",
-     "exp": "MAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "4:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "12:40 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "6:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "9:05 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -2505,7 +1875,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2515,7 +1885,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2525,7 +1895,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2535,7 +1905,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2545,7 +1915,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Kids Cinema",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2555,7 +1925,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Kids Cinema",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2565,7 +1935,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:45 pm",
      "exp": "Kids Cinema",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2575,7 +1945,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2585,7 +1955,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46520/jumbo-a-giant-heart-animation",
@@ -2594,28 +1964,8 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "8:15 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:00 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
@@ -2625,7 +1975,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:15 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
@@ -2635,7 +1985,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:45 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
@@ -2645,8 +1995,28 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
+     "time": "8:15 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-15",
+     "time": "10:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
      "price": null,
@@ -2665,58 +2035,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "10:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "8:15 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-15",
-     "time": "6:00 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "10:45 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "6:15 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "4:00 pm",
+     "date": "2026-12-16",
+     "time": "1:10 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
      "price": null,
@@ -2753,46 +2073,6 @@
      "src": "direct"
     },
     {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-16",
-     "time": "1:10 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1461/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:00 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-15",
@@ -2817,16 +2097,6 @@
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-15",
      "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "5:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -2902,7 +2172,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/Movie/BookTickets",
@@ -2912,7 +2182,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/Movie/BookTickets",
@@ -2922,7 +2192,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/Movie/BookTickets",
@@ -2932,7 +2202,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/Movie/BookTickets",
@@ -2942,7 +2212,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/Movie/BookTickets",
@@ -2952,30 +2222,10 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/Movie/BookTickets",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "8:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1468/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1468/1/",
      "price": null,
      "src": "direct"
     },
@@ -3016,66 +2266,6 @@
      "time": "1:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1468/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "6:30 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "4:10 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "7:15 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "8:15 pm",
-     "exp": "IMAX",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "11:45 pm",
-     "exp": "IMAX",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
      "price": null,
      "src": "direct"
     },
@@ -3168,46 +2358,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-16",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:05 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:50 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:15 pm",
-     "exp": "IMAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:00 pm",
-     "exp": "IMAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -4130,8 +3280,18 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
-     "time": "11:00 pm",
+     "time": "11:30 pm",
      "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-16",
+     "time": "9:00 pm",
+     "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
      "src": "direct"
@@ -4419,6 +3579,16 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
+     "date": "2026-12-17",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
      "date": "2026-12-18",
      "time": "1:30 pm",
      "exp": "XL",
@@ -4609,6 +3779,56 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "8:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-18",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
      "date": "2026-12-19",
      "time": "4:45 pm",
      "exp": "XL",
@@ -4778,6 +3998,56 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-19",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-19",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-19",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-19",
+     "time": "8:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-19",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-20",
      "time": "4:15 pm",
@@ -4899,10 +4169,230 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-16",
-     "time": "9:00 pm",
+     "date": "2026-12-20",
+     "time": "2:15 pm",
      "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "8:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "11:15 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "4:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "10:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "1:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "10:15 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "4:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "12:15 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "6:45 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "3:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "10:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "8:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
      "src": "direct"
     },
@@ -5129,16 +4619,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-17",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
      "time": "3:30 am",
      "exp": "XL",
@@ -5400,26 +4880,6 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-18",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "8:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
      "time": "1:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
@@ -5441,36 +4901,6 @@
      "cinema": "Epix Dana Mall",
      "date": "2026-12-18",
      "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "11:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
      "price": null,
@@ -5602,86 +5032,6 @@
      "date": "2026-12-19",
      "time": "7:30 pm",
      "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "8:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
-     "time": "11:30 pm",
-     "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
      "price": null,
      "src": "direct"
@@ -5899,27 +5249,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
+     "date": "2026-12-19",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
@@ -5929,8 +5259,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
-     "time": "7:45 pm",
+     "date": "2026-12-19",
+     "time": "1:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
      "price": null,
@@ -5939,28 +5269,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-20",
-     "time": "11:30 pm",
+     "date": "2026-12-19",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
      "price": null,
@@ -6070,16 +5380,6 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-20",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-20",
      "time": "12:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
@@ -6170,6 +5470,256 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "10:50 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "12:30 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "7:30 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "4:00 pm",
+     "exp": "VIP",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "11:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "2:15 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "5:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "9:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-20",
+     "time": "12:15 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "8:20 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "12:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "6:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "10:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "11:15 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "2:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "7:45 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
      "time": "12:15 am",
      "exp": "XL",
      "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
@@ -7143,6 +6693,206 @@
      "time": "12:10 am",
      "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-20",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "12:30 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "1:15 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "4:00 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "7:30 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "8:00 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "11:20 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "11:15 am",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "12:45 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "2:30 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "3:15 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "7:15 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "9:45 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "12:10 am",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
      "price": null,
      "src": "direct"
     },
@@ -8108,6 +7858,76 @@
     },
     {
      "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "10:20 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "1:35 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "5:05 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "8:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "4:10 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "7:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-16",
      "time": "3:15 pm",
@@ -8895,8 +8715,108 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "2:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
+     "time": "1:30 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
      "time": "1:30 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
@@ -9360,6 +9280,116 @@
      "time": "11:00 pm",
      "exp": "IMAX",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-20",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "4:40 pm",
+     "exp": "Platinum Suites",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "12:20 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "3:20 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "6:20 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "9:20 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "12:20 am",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "11:00 am",
+     "exp": "IMAX",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "2:00 pm",
+     "exp": "IMAX",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "5:00 pm",
+     "exp": "IMAX",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "8:00 pm",
+     "exp": "IMAX",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "IMAX",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-21",
      "price": null,
      "src": "direct"
     },
@@ -9885,6 +9915,126 @@
     },
     {
      "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "11:55 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "3:05 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "6:10 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "9:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "10:30 am",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "1:40 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "4:45 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "8:00 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "11:00 pm",
+     "exp": "IMAX",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "3:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "7:00 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-21",
+     "time": "10:30 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-15",
      "time": "7:15 pm",
@@ -9932,7 +10082,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -9942,7 +10092,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -9952,7 +10102,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -9962,7 +10112,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -9972,7 +10122,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -9982,7 +10132,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -9992,7 +10142,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -10002,7 +10152,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46480/sophia-tunisian",
@@ -10011,46 +10161,6 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1459/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "3:30 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1459/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1459/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "8:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1459/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "8:30 pm",
@@ -10088,66 +10198,6 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1459/1/",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:15 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -10237,7 +10287,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46523/bury-the-devil-english",
@@ -10247,7 +10297,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46523/bury-the-devil-english",
@@ -10257,7 +10307,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46523/bury-the-devil-english",
@@ -10267,7 +10317,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46523/bury-the-devil-english",
@@ -10277,7 +10327,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46523/bury-the-devil-english",
@@ -10287,36 +10337,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1471/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1471/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1471/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "9:00 pm",
      "exp": "Standard",
@@ -10343,36 +10363,6 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1471/1/",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:05 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -10410,56 +10400,6 @@
      "date": "2026-12-16",
      "time": "10:45 am",
      "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "10:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "11:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "8:45 pm",
-     "exp": "THEATRE",
      "book": null,
      "price": null,
      "src": "elcinema"
@@ -10544,7 +10484,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46455/hexed-animation",
@@ -10554,38 +10494,18 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "8:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "3:35 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-15",
-     "time": "8:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "1:45 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-15",
+     "time": "8:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
@@ -10653,9 +10573,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Al Liwan",
+     "cinema": "Epix Dana Mall",
      "date": "2026-12-17",
-     "time": "5:00 pm",
+     "time": "12:00 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
@@ -10673,9 +10593,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
+     "cinema": "Epix Al Liwan",
      "date": "2026-12-17",
-     "time": "12:00 pm",
+     "time": "5:00 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
@@ -10725,7 +10645,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-19",
-     "time": "12:00 pm",
+     "time": "4:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
@@ -10735,7 +10655,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-19",
-     "time": "4:30 pm",
+     "time": "12:00 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
@@ -10755,7 +10675,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
-     "time": "12:00 pm",
+     "time": "4:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
@@ -10765,6 +10685,26 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
+     "time": "12:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "12:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
      "time": "4:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
@@ -10772,64 +10712,14 @@
      "src": "direct"
     },
     {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:00 am",
-     "exp": "Standard",
-     "book": null,
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "5:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
      "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:20 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:40 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:20 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:40 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
+     "src": "direct"
     },
     {
      "chain": "VOX",
@@ -10934,26 +10824,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "3:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
      "date": "2026-12-15",
      "time": "3:15 pm",
      "exp": "Standard",
@@ -11009,26 +10879,6 @@
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
      "date": "2026-12-15",
      "time": "4:30 pm",
      "exp": "Standard",
@@ -11059,7 +10909,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46525/mr-bhaarath-tamil",
@@ -11069,7 +10919,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46525/mr-bhaarath-tamil",
@@ -11079,20 +10929,10 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46525/mr-bhaarath-tamil",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "10:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1470/1/",
      "price": null,
      "src": "direct"
     },
@@ -11157,7 +10997,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46371/the-cat-in-the-hat-english",
@@ -11167,7 +11007,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:30 pm",
      "exp": "Kids Cinema",
      "book": "https://www.q-tickets.com/MovieDetailsList/46371/the-cat-in-the-hat-english",
@@ -11177,7 +11017,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:15 pm",
      "exp": "Kids Cinema",
      "book": "https://www.q-tickets.com/MovieDetailsList/46371/the-cat-in-the-hat-english",
@@ -11187,7 +11027,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:00 pm",
      "exp": "Kids Cinema",
      "book": "https://www.q-tickets.com/MovieDetailsList/46371/the-cat-in-the-hat-english",
@@ -11197,7 +11037,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:45 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46371/the-cat-in-the-hat-english",
@@ -11207,20 +11047,10 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46392/the-cat-in-the-hat-arabic",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1104/1/",
      "price": null,
      "src": "direct"
     },
@@ -11287,6 +11117,16 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "2:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1104/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Standard",
@@ -11335,54 +11175,14 @@
      "src": "direct"
     },
     {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "12:00 pm",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "3:00 pm",
      "exp": "Standard",
-     "book": null,
+     "book": "https://www.epixcinemas.com/now-showing-booking/1431/1/",
      "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
+     "src": "direct"
     },
     {
      "chain": "VOX",
@@ -11514,16 +11314,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1352/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "6:00 pm",
      "exp": "Standard",
@@ -11582,52 +11372,12 @@
      "src": "direct"
     },
     {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "8:15 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "11:20 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
      "time": "5:00 pm",
-     "exp": "IMAX",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1352/1/",
      "price": null,
      "src": "direct"
     },
@@ -11720,76 +11470,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-16",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:15 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:45 pm",
-     "exp": "IMAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "IMAX",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -11914,56 +11594,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "5:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
      "date": "2026-12-15",
      "time": "12:00 pm",
      "exp": "Standard",
@@ -12068,36 +11698,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "6:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "7:45 pm",
      "exp": "Standard",
@@ -12124,106 +11724,6 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1376/1/",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "12:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -12348,66 +11848,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "12:10 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "3:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "5:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:30 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
      "date": "2026-12-15",
      "time": "12:10 pm",
      "exp": "Standard",
@@ -12512,26 +11952,6 @@
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "7:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
      "date": "2026-12-15",
      "time": "7:30 pm",
      "exp": "Standard",
@@ -12562,7 +11982,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
@@ -12572,7 +11992,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
@@ -12582,7 +12002,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
@@ -12592,7 +12012,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
@@ -12602,7 +12022,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46446/hail-mary-malayalam",
@@ -12698,6 +12118,26 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1441/1/",
      "price": null,
      "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "1:20 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1441/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "11:10 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1441/1/",
+     "price": null,
+     "src": "direct"
     }
    ]
   },
@@ -12719,7 +12159,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:45 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46192/heart-of-the-beast-english",
@@ -12729,7 +12169,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 am",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46192/heart-of-the-beast-english",
@@ -12739,42 +12179,12 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:15 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46192/heart-of-the-beast-english",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -12857,7 +12267,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46522/the-gentleman-english",
@@ -12867,7 +12277,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46522/the-gentleman-english",
@@ -12877,7 +12287,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46522/the-gentleman-english",
@@ -12887,7 +12297,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46522/the-gentleman-english",
@@ -12897,26 +12307,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1472/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1472/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "Standard",
@@ -12933,36 +12323,6 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1472/1/",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -13049,7 +12409,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13059,7 +12419,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13069,7 +12429,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13079,7 +12439,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13089,7 +12449,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13099,7 +12459,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13109,7 +12469,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13119,7 +12479,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
@@ -13141,26 +12501,6 @@
    ],
    "indian": true,
    "shows": [
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "5:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
@@ -13204,7 +12544,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46461/eeetha-hindi",
@@ -13214,7 +12554,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46461/eeetha-hindi",
@@ -13224,7 +12564,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46461/eeetha-hindi",
@@ -13234,7 +12574,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46461/eeetha-hindi",
@@ -13244,7 +12584,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46461/eeetha-hindi",
@@ -13254,18 +12594,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "7:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "9:00 pm",
+     "date": "2026-12-15",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13295,7 +12625,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
-     "time": "11:00 pm",
+     "time": "7:40 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13315,17 +12645,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-17",
-     "time": "10:00 am",
+     "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13345,7 +12665,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-17",
-     "time": "4:30 pm",
+     "time": "10:00 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13354,8 +12674,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-18",
-     "time": "10:00 am",
+     "date": "2026-12-17",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13384,7 +12704,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-19",
+     "date": "2026-12-18",
      "time": "10:00 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
@@ -13406,6 +12726,16 @@
      "cinema": "Epix Dana Mall",
      "date": "2026-12-19",
      "time": "7:50 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-19",
+     "time": "10:00 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13426,6 +12756,26 @@
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
      "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "7:50 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1434/1/",
      "price": null,
@@ -13446,7 +12796,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13456,7 +12806,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13466,7 +12816,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13476,7 +12826,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13486,7 +12836,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13496,7 +12846,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13506,7 +12856,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13516,7 +12866,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13526,7 +12876,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13536,7 +12886,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13546,7 +12896,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13556,7 +12906,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46463/maatrubhumi-hindi",
@@ -13581,26 +12931,6 @@
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "10:45 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
      "date": "2026-12-15",
      "time": "4:45 pm",
      "exp": "Standard",
@@ -13631,7 +12961,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46531/makkal-kaavalan-tamil",
@@ -13641,30 +12971,10 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46531/makkal-kaavalan-tamil",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1466/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "10:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1466/1/",
      "price": null,
      "src": "direct"
     },
@@ -13703,7 +13013,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13713,7 +13023,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13723,7 +13033,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13733,7 +13043,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13743,7 +13053,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13753,7 +13063,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:45 am",
      "exp": "Atmos",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13763,7 +13073,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:45 pm",
      "exp": "Atmos",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13773,7 +13083,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:45 pm",
      "exp": "Atmos",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13783,7 +13093,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:45 pm",
      "exp": "Atmos",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13793,7 +13103,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:45 pm",
      "exp": "Atmos",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13803,7 +13113,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Al Hamra",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13813,7 +13123,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Al Hamra",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13823,7 +13133,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Al Hamra",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "6:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13833,7 +13143,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Al Hamra",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "9:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13843,7 +13153,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Al Hamra",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:59 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46485/mayan-beyond-the-shadows-chapter-1-malayalam",
@@ -13862,16 +13172,6 @@
    "genres": [],
    "indian": true,
    "shows": [
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
@@ -13895,7 +13195,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:00 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46541/arikomban-tamil",
@@ -13905,7 +13205,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46541/arikomban-tamil",
@@ -13932,62 +13232,12 @@
     {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
      "date": "2026-12-15",
      "time": "7:40 pm",
      "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-15",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -14057,26 +13307,6 @@
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
      "date": "2026-12-15",
      "time": "2:30 pm",
      "exp": "Standard",
@@ -14137,16 +13367,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
      "date": "2026-12-15",
      "time": "8:15 pm",
      "exp": "Standard",
@@ -14168,7 +13388,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-17",
-     "time": "11:00 pm",
+     "time": "10:45 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
      "price": null,
@@ -14178,7 +13398,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-17",
-     "time": "10:45 am",
+     "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
      "price": null,
@@ -14268,6 +13488,36 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "1:50 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "10:45 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
      "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1445/1/",
@@ -14290,36 +13540,6 @@
    ],
    "indian": true,
    "shows": [
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
     {
      "chain": "Mukta A2",
      "cinema": "Mukta A2 Juffair Mall",
@@ -14543,36 +13763,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "5:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
      "date": "2026-12-15",
      "time": "11:00 pm",
      "exp": "XL",
@@ -14584,7 +13774,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-15",
-     "time": "2:00 pm",
+     "time": "1:30 pm",
      "exp": "XL",
      "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
      "price": null,
@@ -14594,28 +13784,8 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-15",
-     "time": "5:00 pm",
+     "time": "4:30 pm",
      "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-16",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-16",
-     "time": "2:00 pm",
-     "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
      "price": null,
      "src": "direct"
@@ -14634,7 +13804,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-16",
-     "time": "5:00 pm",
+     "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
      "price": null,
@@ -14653,8 +13823,18 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-17",
-     "time": "8:00 pm",
+     "date": "2026-12-16",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-16",
+     "time": "2:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
      "price": null,
@@ -14665,6 +13845,16 @@
      "cinema": "Epix Dana Mall",
      "date": "2026-12-17",
      "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-17",
+     "time": "8:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
      "price": null,
@@ -14724,6 +13914,26 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-20",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-21",
      "time": "8:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1430/1/",
@@ -14749,7 +13959,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "1:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46516/sankarabharanam-re-release-malayalam",
@@ -14759,7 +13969,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46516/sankarabharanam-re-release-malayalam",
@@ -14769,7 +13979,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:45 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46515/sankarabharanam-re-release-tamil",
@@ -14779,7 +13989,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "4:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46515/sankarabharanam-re-release-tamil",
@@ -14789,20 +13999,10 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46515/sankarabharanam-re-release-tamil",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-14",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1469/1/",
      "price": null,
      "src": "direct"
     },
@@ -14833,26 +14033,6 @@
    ],
    "indian": false,
    "shows": [
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:55 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:40 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
@@ -14888,36 +14068,6 @@
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-16",
      "time": "9:05 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "4:50 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -15008,7 +14158,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46310/the-dino-family-animation",
@@ -15018,7 +14168,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 am",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46310/the-dino-family-animation",
@@ -15043,16 +14193,6 @@
     {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
      "date": "2026-12-15",
      "time": "1:20 pm",
      "exp": "Standard",
@@ -15069,56 +14209,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-15",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:45 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "9:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -15217,46 +14307,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "12:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "4:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-15",
      "time": "12:25 pm",
      "exp": "Standard",
@@ -15299,16 +14349,6 @@
      "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-16",
      "time": "10:00 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-14",
-     "time": "9:35 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -15490,6 +14530,46 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1475/1/",
      "price": null,
      "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "5:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1475/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1475/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "1:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1475/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-21",
+     "time": "3:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1475/1/",
+     "price": null,
+     "src": "direct"
     }
    ]
   },
@@ -15506,7 +14586,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:00 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46424/aaksamlo-oka-tara-malayalam",
@@ -15516,7 +14596,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "7:15 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46424/aaksamlo-oka-tara-malayalam",
@@ -15538,7 +14618,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "12:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46518/arivu-tamil",
@@ -15548,7 +14628,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "5:45 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46518/arivu-tamil",
@@ -15558,7 +14638,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "11:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46518/arivu-tamil",
@@ -15582,56 +14662,6 @@
    ],
    "indian": false,
    "shows": [
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "6:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
@@ -15732,26 +14762,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "1:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "7:55 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-15",
      "time": "1:45 pm",
      "exp": "Standard",
@@ -15805,7 +14815,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "3:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46382/ramayana-3d-hindi",
@@ -15815,7 +14825,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46382/ramayana-3d-hindi",
@@ -15840,26 +14850,6 @@
      "cinema": "Mukta A2 Juffair Mall",
      "date": "2026-12-15",
      "time": "2:30 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "6:15 pm",
-     "exp": "Standard",
-     "book": "https://www.muktaa2cinemas.com/bahrain",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2 Juffair Mall",
-     "date": "2026-12-14",
-     "time": "10:00 pm",
      "exp": "Standard",
      "book": "https://www.muktaa2cinemas.com/bahrain",
      "price": null,
@@ -15942,26 +14932,6 @@
     {
      "chain": "VOX",
      "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "11:30 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-14",
-     "time": "5:45 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-15",
      "time": "11:30 am",
      "exp": "Standard",
@@ -16002,16 +14972,6 @@
     {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-14",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-14",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
      "date": "2026-12-15",
      "time": "1:40 pm",
      "exp": "Standard",
@@ -16044,7 +15004,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "2:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46364/train-tamil",
@@ -16054,7 +15014,7 @@
     {
      "chain": "Cineco",
      "cinema": "Cineco Juffair",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "time": "8:15 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46364/train-tamil",
