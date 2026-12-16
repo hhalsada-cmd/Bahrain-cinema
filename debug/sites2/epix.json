@@ -1,20 +1,18 @@
 {
  "pages": [
-  "1108: 209 shows from 2 show lists",
+  "1108: 211 shows from 2 show lists",
+  "1446: 86 shows from 2 show lists",
   "1116: 60 shows from 2 show lists",
-  "1388: 39 shows from 2 show lists",
-  "1377: 23 shows from 2 show lists",
-  "1434: 19 shows from 2 show lists",
+  "1388: 35 shows from 2 show lists",
+  "1377: 24 shows from 2 show lists",
+  "1434: 18 shows from 2 show lists",
   "1445: 18 shows from 2 show lists",
-  "1430: 14 shows from 2 show lists",
-  "1461: 4 shows from 2 show lists",
-  "1468: 1 shows from 2 show lists",
-  "1446: 103 shows from 2 show lists",
   "1475: 52 shows from 2 show lists",
+  "1430: 12 shows from 2 show lists",
   "1441: 12 shows from 2 show lists",
-  "1431: 6 shows from 2 show lists",
-  "1352: 6 shows from 2 show lists",
   "1104: 6 shows from 2 show lists",
+  "1352: 6 shows from 2 show lists",
+  "1431: 6 shows from 2 show lists",
   "1106: 25 shows from 2 show lists",
   "1425: 13 shows from 2 show lists"
  ],
@@ -23,6 +21,13 @@
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday (Infinity Vision)",
+   "lang_name": "English",
+   "available_dates": "2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+  },
+  {
+   "movie_id": 1446,
+   "content_lang_id": 1,
+   "movie_title": "Avengers: Doomsday ",
    "lang_name": "English",
    "available_dates": "2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
@@ -62,38 +67,17 @@
    "available_dates": "2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
-   "movie_id": 1430,
-   "content_lang_id": 1,
-   "movie_title": "Mayan Beyond The Shadows: Chapter 1",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
-  },
-  {
-   "movie_id": 1461,
-   "content_lang_id": 1,
-   "movie_title": "Jumbo",
-   "lang_name": "English",
-   "available_dates": "2026-12-16"
-  },
-  {
-   "movie_id": 1468,
-   "content_lang_id": 1,
-   "movie_title": "The Odyssey (Re-release)",
-   "lang_name": "English",
-   "available_dates": "2026-12-16"
-  },
-  {
-   "movie_id": 1446,
-   "content_lang_id": 1,
-   "movie_title": "Avengers: Doomsday ",
-   "lang_name": "English",
-   "available_dates": "2026-12-16,2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
-  },
-  {
    "movie_id": 1475,
    "content_lang_id": 1,
    "movie_title": "A Mouse Hunt For Christmas",
    "lang_name": "English",
+   "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
+  },
+  {
+   "movie_id": 1430,
+   "content_lang_id": 1,
+   "movie_title": "Mayan Beyond The Shadows: Chapter 1",
+   "lang_name": "Malayalam",
    "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
@@ -104,10 +88,10 @@
    "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
-   "movie_id": 1431,
+   "movie_id": 1104,
    "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat (Arabic)",
-   "lang_name": "Arabic",
+   "movie_title": " The Cat In The Hat",
+   "lang_name": "English",
    "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
@@ -118,10 +102,10 @@
    "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
-   "movie_id": 1104,
+   "movie_id": 1431,
    "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat",
-   "lang_name": "English",
+   "movie_title": " The Cat In The Hat (Arabic)",
+   "lang_name": "Arabic",
    "available_dates": "2026-12-17,2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22"
   },
   {
