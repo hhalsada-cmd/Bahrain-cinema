@@ -2,9 +2,9 @@
  "pages": [
   {
    "step": "goto",
-   "arg": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
+   "arg": "https://q-tickets.com/Movies/MoviesListDetails?id=46545&Date=2026-12-17",
    "status": 403,
-   "url": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
+   "url": "https://q-tickets.com/Movies/MoviesListDetails?id=46545&Date=2026-12-17",
    "title": "403 Forbidden",
    "text": "403 Forbidden",
    "links": []
@@ -12,7 +12,7 @@
  ],
  "calls": [
   {
-   "url": "https://www.q-tickets.com/MovieDetailsList/46521/spring-in-imroz-turkish",
+   "url": "https://q-tickets.com/Movies/MoviesListDetails?id=46545&Date=2026-12-17",
    "method": "GET",
    "status": 403,
    "type": "text/html",
