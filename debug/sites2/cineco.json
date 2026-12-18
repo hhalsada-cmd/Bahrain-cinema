@@ -1,20 +1,3 @@
 {
- "films": [
-  "https://bahrain.cineco.net/amy_movie/a-mouse-hunt-for-christmas/",
-  "https://bahrain.cineco.net/amy_movie/avengers-doomsday/",
-  "https://bahrain.cineco.net/amy_movie/avengers-doomsdayinfinity/",
-  "https://bahrain.cineco.net/amy_movie/dune-part-three-2/",
-  "https://bahrain.cineco.net/amy_movie/eetha/",
-  "https://bahrain.cineco.net/amy_movie/hadoota/",
-  "https://bahrain.cineco.net/amy_movie/hail-mary/",
-  "https://bahrain.cineco.net/amy_movie/hexed/",
-  "https://bahrain.cineco.net/amy_movie/jumanji-open-world/",
-  "https://bahrain.cineco.net/amy_movie/king/",
-  "https://bahrain.cineco.net/amy_movie/love-bite-tamil2026/",
-  "https://bahrain.cineco.net/amy_movie/mayan-beyond-the-shadows-ch1/",
-  "https://bahrain.cineco.net/amy_movie/the-angry-birds-movie-3/",
-  "https://bahrain.cineco.net/amy_movie/the-cat-in-the-hat2026/",
-  "https://bahrain.cineco.net/amy_movie/the-cat-in-the-hat2026arab/"
- ],
- "sample_page": "https://bahrain.cineco.net/amy_movie/a-mouse-hunt-for-christmas/"
+ "films": []
 }
