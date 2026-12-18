@@ -1,18 +1,18 @@
 {
  "pages": [
-  "1108: 170 shows from 2 show lists",
-  "1475: 50 shows from 2 show lists",
-  "1388: 30 shows from 2 show lists",
-  "1377: 18 shows from 2 show lists",
-  "1434: 16 shows from 2 show lists",
-  "1441: 12 shows from 2 show lists",
+  "1108: 158 shows from 2 show lists",
+  "1388: 29 shows from 2 show lists",
+  "1377: 17 shows from 2 show lists",
   "1431: 6 shows from 2 show lists",
-  "1104: 6 shows from 2 show lists",
+  "1475: 48 shows from 2 show lists",
+  "1434: 15 shows from 2 show lists",
+  "1441: 11 shows from 2 show lists",
+  "1104: 5 shows from 2 show lists",
   "1352: 6 shows from 2 show lists",
-  "1446: 76 shows from 2 show lists",
-  "1116: 59 shows from 2 show lists",
+  "1446: 74 shows from 2 show lists",
+  "1116: 56 shows from 2 show lists",
   "1430: 12 shows from 2 show lists",
-  "1445: 17 shows from 2 show lists",
+  "1445: 15 shows from 2 show lists",
   "1106: 25 shows from 2 show lists",
   "1425: 13 shows from 2 show lists"
  ],
@@ -21,13 +21,6 @@
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
-   "lang_name": "English",
-   "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1475,
-   "content_lang_id": 1,
-   "movie_title": "A Mouse Hunt For Christmas",
    "lang_name": "English",
    "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
   },
@@ -46,6 +39,20 @@
    "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
   },
   {
+   "movie_id": 1431,
+   "content_lang_id": 1,
+   "movie_title": " The Cat In The Hat (Arabic)",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1475,
+   "content_lang_id": 1,
+   "movie_title": "A Mouse Hunt For Christmas",
+   "lang_name": "English",
+   "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
    "movie_id": 1434,
    "content_lang_id": 1,
    "movie_title": "Eetha",
@@ -57,13 +64,6 @@
    "content_lang_id": 1,
    "movie_title": "Hail Mary",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1431,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat (Arabic)",
-   "lang_name": "Arabic",
    "available_dates": "2026-12-18,2026-12-19,2026-12-20,2026-12-21,2026-12-22,2026-12-23"
   },
   {
