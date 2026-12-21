@@ -1,112 +1,112 @@
 {
  "pages": [
-  "1475: 31 shows from 2 show lists",
-  "1388: 25 shows from 2 show lists",
-  "1377: 10 shows from 2 show lists",
-  "1352: 8 shows from 2 show lists",
+  "1108: 62 shows from 2 show lists",
+  "1475: 24 shows from 2 show lists",
+  "1446: 19 shows from 2 show lists",
+  "1430: 6 shows from 2 show lists",
+  "1445: 6 shows from 2 show lists",
   "1104: 3 shows from 2 show lists",
-  "1108: 78 shows from 2 show lists",
-  "1446: 25 shows from 2 show lists",
-  "1430: 8 shows from 2 show lists",
-  "1445: 7 shows from 2 show lists",
-  "1116: 36 shows from 2 show lists",
-  "1434: 15 shows from 2 show lists",
-  "1431: 4 shows from 2 show lists",
-  "1441: 14 shows from 2 show lists",
+  "1116: 29 shows from 2 show lists",
+  "1434: 12 shows from 2 show lists",
+  "1377: 8 shows from 2 show lists",
+  "1352: 6 shows from 2 show lists",
+  "1431: 3 shows from 2 show lists",
+  "1388: 19 shows from 2 show lists",
+  "1441: 12 shows from 2 show lists",
   "1106: 25 shows from 2 show lists",
   "1425: 13 shows from 2 show lists"
  ],
  "movies": [
   {
-   "movie_id": 1475,
-   "content_lang_id": 1,
-   "movie_title": "A Mouse Hunt For Christmas",
-   "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1388,
-   "content_lang_id": 1,
-   "movie_title": "Hadoota ",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1377,
-   "content_lang_id": 1,
-   "movie_title": "Hexed",
-   "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1352,
-   "content_lang_id": 1,
-   "movie_title": " The Hunger Games: Sunrise on the Reaping",
-   "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1104,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat",
-   "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
    "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1475,
+   "content_lang_id": 1,
+   "movie_title": "A Mouse Hunt For Christmas",
+   "lang_name": "English",
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1446,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday ",
    "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1430,
    "content_lang_id": 1,
    "movie_title": "Mayan Beyond The Shadows: Chapter 1",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1445,
    "content_lang_id": 1,
    "movie_title": "Maatrubhumi: May War Rest in Peace",
    "lang_name": "Hindi",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1104,
+   "content_lang_id": 1,
+   "movie_title": " The Cat In The Hat",
+   "lang_name": "English",
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1116,
    "content_lang_id": 1,
    "movie_title": "Dune: Part Three",
    "lang_name": "English",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1434,
    "content_lang_id": 1,
    "movie_title": "Eetha",
    "lang_name": "Hindi",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1377,
+   "content_lang_id": 1,
+   "movie_title": "Hexed",
+   "lang_name": "English",
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1352,
+   "content_lang_id": 1,
+   "movie_title": " The Hunger Games: Sunrise on the Reaping",
+   "lang_name": "English",
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1431,
    "content_lang_id": 1,
    "movie_title": " The Cat In The Hat (Arabic)",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1388,
+   "content_lang_id": 1,
+   "movie_title": "Hadoota ",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1441,
    "content_lang_id": 1,
    "movie_title": "Hail Mary",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-20,2026-12-21,2026-12-22,2026-12-23"
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
    "movie_id": 1106,
