@@ -1,18 +1,18 @@
 {
  "pages": [
-  "1108: 62 shows from 2 show lists",
-  "1475: 24 shows from 2 show lists",
-  "1446: 19 shows from 2 show lists",
+  "1108: 55 shows from 2 show lists",
+  "1475: 22 shows from 2 show lists",
+  "1446: 18 shows from 2 show lists",
   "1430: 6 shows from 2 show lists",
-  "1445: 6 shows from 2 show lists",
-  "1104: 3 shows from 2 show lists",
-  "1116: 29 shows from 2 show lists",
-  "1434: 12 shows from 2 show lists",
-  "1377: 8 shows from 2 show lists",
+  "1104: 2 shows from 2 show lists",
+  "1116: 27 shows from 2 show lists",
+  "1434: 11 shows from 2 show lists",
+  "1377: 7 shows from 2 show lists",
   "1352: 6 shows from 2 show lists",
+  "1445: 5 shows from 2 show lists",
   "1431: 3 shows from 2 show lists",
   "1388: 19 shows from 2 show lists",
-  "1441: 12 shows from 2 show lists",
+  "1441: 11 shows from 2 show lists",
   "1106: 25 shows from 2 show lists",
   "1425: 13 shows from 2 show lists"
  ],
@@ -43,13 +43,6 @@
    "content_lang_id": 1,
    "movie_title": "Mayan Beyond The Shadows: Chapter 1",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
-  },
-  {
-   "movie_id": 1445,
-   "content_lang_id": 1,
-   "movie_title": "Maatrubhumi: May War Rest in Peace",
-   "lang_name": "Hindi",
    "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
@@ -85,6 +78,13 @@
    "content_lang_id": 1,
    "movie_title": " The Hunger Games: Sunrise on the Reaping",
    "lang_name": "English",
+   "available_dates": "2026-12-21,2026-12-22,2026-12-23"
+  },
+  {
+   "movie_id": 1445,
+   "content_lang_id": 1,
+   "movie_title": "Maatrubhumi: May War Rest in Peace",
+   "lang_name": "Hindi",
    "available_dates": "2026-12-21,2026-12-22,2026-12-23"
   },
   {
