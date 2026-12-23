@@ -5,11 +5,11 @@
    "JUFFAIR MALL, JUFFAIR"
   ]
  ],
- "dates_21364": "<option value=\"0\">Date</option><option style=font-size:11px; value='12/22/2026'>Tue 22<sup>nd</sup> Dec</option><option style=font-size:11px; value='12/23/2026'>Wed 23<sup>rd</sup> Dec</option>",
- "times_21364_12/22/2026": "<option value=\"0\">Time</option><option  value='04:30:00 PM_117963'>04:30 PM</option><option  value='07:30:00 PM_117964'>07:30 PM</option><option  value='10:30:00 PM_117965'>10:30 PM</option>",
+ "dates_21364": "<option value=\"0\">Date</option><option style=font-size:11px; value='12/23/2026'>Wed 23<sup>rd</sup> Dec</option>",
  "times_21364_12/23/2026": "<option value=\"0\">Time</option><option  value='04:30:00 PM_117966'>04:30 PM</option><option  value='07:30:00 PM_117967'>07:30 PM</option><option  value='10:30:00 PM_117968'>10:30 PM</option>",
- "times_21739_12/22/2026": "<option value=\"0\">Time</option><option  value='04:00:00 PM_117951'>04:00 PM</option><option  value='05:00:00 PM_117930'>05:00 PM</option><option  value='06:00:00 PM_117941'>06:00 PM</option><option  value='07:00:00 PM_117952'>07:00 PM</option><option  value='08:00:00 PM_117931'>08:00 PM</option><option  value='09:00:00 PM_117942'>09:00 PM</option><option  value='10:00:00 PM_117953'>10:00 PM</option><option  value='11:00:00 PM_117932'>11:00 PM</option>",
- "times_21739_12/23/2026": "<option value=\"0\">Time</option><option  value='02:00:00 PM_117933'>02:00 PM</option><option  value='04:00:00 PM_117954'>04:00 PM</option><option  value='05:00:00 PM_117934'>05:00 PM</option><option  value='06:00:00 PM_117943'>06:00 PM</option><option  value='07:00:00 PM_117955'>07:00 PM</option><option  value='08:00:00 PM_117935'>08:00 PM</option><option  value='09:00:00 PM_117944'>09:00 PM</option><option  value='10:00:00 PM_117956'>10:00 PM</option><option  value='11:00:00 PM_117936'>11:00 PM</option>",
- "times_21739_12/24/2026": "<option value=\"0\">Time</option><option  value='12:30:00 PM_118013'>12:30 PM</option><option  value='05:45:00 PM_118014'>05:45 PM</option>",
- "times_21739_12/25/2026": "<option value=\"0\">Time</option><option  value='12:30:00 PM_118017'>12:30 PM</option><option  value='05:45:00 PM_118018'>05:45 PM</option>"
+ "dates_21731": "<option value=\"0\">Date</option><option style=font-size:11px; value='12/23/2026'>Wed 23<sup>rd</sup> Dec</option><option style=font-size:11px; value='12/24/2026'>Thu 24<sup>th</sup> Dec</option><option style=font-size:11px; value='12/25/2026'>Fri 25<sup>th</sup> Dec</option><option style=font-size:11px; value='12/26/2026'>Sat 26<sup>th</sup> Dec</option>",
+ "times_21731_12/23/2026": "<option value=\"0\">Time</option><option  value='11:00:00 PM_118023'>11:00 PM</option>",
+ "times_21731_12/24/2026": "<option value=\"0\">Time</option><option  value='12:30:00 PM_117997'>12:30 PM</option><option  value='06:00:00 PM_117998'>06:00 PM</option><option  value='12:30:00 AM_118025'>12:30 AM</option>",
+ "times_21731_12/25/2026": "<option value=\"0\">Time</option><option  value='12:30:00 PM_118002'>12:30 PM</option><option  value='06:00:00 PM_118003'>06:00 PM</option><option  value='11:59:00 PM_118004'>11:59 PM</option>",
+ "times_21731_12/26/2026": "<option value=\"0\">Time</option><option  value='12:30:00 PM_118007'>12:30 PM</option><option  value='06:00:00 PM_118009'>06:00 PM</option><option  value='11:59:00 PM_118010'>11:59 PM</option>"
 }
