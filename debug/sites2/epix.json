@@ -1,23 +1,21 @@
 {
  "pages": [
-  "1108: 99 shows from 2 show lists",
-  "1388: 45 shows from 2 show lists",
-  "1116: 45 shows from 2 show lists",
-  "1475: 25 shows from 2 show lists",
-  "1434: 18 shows from 2 show lists",
-  "1377: 10 shows from 2 show lists",
-  "1446: 6 shows from 2 show lists",
-  "1441: 4 shows from 2 show lists",
-  "1352: 2 shows from 2 show lists",
-  "1430: 2 shows from 2 show lists",
-  "1445: 2 shows from 2 show lists",
-  "1104: 1 shows from 2 show lists",
-  "1431: 1 shows from 2 show lists",
-  "1107: 89 shows from 2 show lists",
+  "1108: 83 shows from 2 show lists",
+  "1388: 38 shows from 2 show lists",
+  "1116: 38 shows from 2 show lists",
+  "1475: 19 shows from 2 show lists",
+  "1434: 15 shows from 2 show lists",
+  "1446: 2 shows from 2 show lists",
+  "1352: 0 shows from 2 show lists",
+  "1430: 0 shows from 2 show lists",
+  "1441: 1 shows from 2 show lists",
+  "1445: 1 shows from 2 show lists",
+  "1107: 91 shows from 2 show lists",
   "1261: 89 shows from 2 show lists",
   "1106: 82 shows from 2 show lists",
   "1425: 65 shows from 2 show lists",
-  "1476: 28 shows from 2 show lists"
+  "1476: 28 shows from 2 show lists",
+  "1377: 7 shows from 2 show lists"
  ],
  "movies": [
   {
@@ -56,24 +54,10 @@
    "available_dates": "2026-12-23,2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
-   "movie_id": 1377,
-   "content_lang_id": 1,
-   "movie_title": "Hexed",
-   "lang_name": "English",
-   "available_dates": "2026-12-23,2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
    "movie_id": 1446,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday ",
    "lang_name": "English",
-   "available_dates": "2026-12-23"
-  },
-  {
-   "movie_id": 1441,
-   "content_lang_id": 1,
-   "movie_title": "Hail Mary",
-   "lang_name": "Malayalam",
    "available_dates": "2026-12-23"
   },
   {
@@ -91,6 +75,13 @@
    "available_dates": "2026-12-23"
   },
   {
+   "movie_id": 1441,
+   "content_lang_id": 1,
+   "movie_title": "Hail Mary",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-23"
+  },
+  {
    "movie_id": 1445,
    "content_lang_id": 1,
    "movie_title": "Maatrubhumi: May War Rest in Peace",
@@ -98,25 +89,11 @@
    "available_dates": "2026-12-23"
   },
   {
-   "movie_id": 1104,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat",
-   "lang_name": "English",
-   "available_dates": "2026-12-23"
-  },
-  {
-   "movie_id": 1431,
-   "content_lang_id": 1,
-   "movie_title": " The Cat In The Hat (Arabic)",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-23"
-  },
-  {
    "movie_id": 1107,
    "content_lang_id": 1,
    "movie_title": "Jumanji: Open World",
    "lang_name": "English",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-23,2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1261,
@@ -144,6 +121,13 @@
    "content_lang_id": 1,
    "movie_title": "Al Oyoon Al Sahera ",
    "lang_name": "Arabic",
+   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1377,
+   "content_lang_id": 1,
+   "movie_title": "Hexed",
+   "lang_name": "English",
    "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   }
  ]
