@@ -2,9 +2,9 @@
  "pages": [
   {
    "step": "goto",
-   "arg": "https://q-tickets.com/Movies/MoviesListDetails?id=46545&Date=2026-12-17",
+   "arg": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
    "status": 403,
-   "url": "https://q-tickets.com/Movies/MoviesListDetails?id=46545&Date=2026-12-17",
+   "url": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
    "title": "403 Forbidden",
    "text": "403 Forbidden",
    "links": []
@@ -12,7 +12,7 @@
  ],
  "calls": [
   {
-   "url": "https://q-tickets.com/Movies/MoviesListDetails?id=46545&Date=2026-12-17",
+   "url": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
    "method": "GET",
    "status": 403,
    "type": "text/html",

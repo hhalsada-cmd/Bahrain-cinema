@@ -1,20 +1,18 @@
 {
  "films": [
-  "https://bahrain.cineco.net/amy_movie/a-mouse-hunt-for-christmas/",
+  "https://bahrain.cineco.net/amy_movie/al3yoon-al-sahera-alsaas/",
+  "https://bahrain.cineco.net/amy_movie/asareeri/",
+  "https://bahrain.cineco.net/amy_movie/athi-mano-haram/",
   "https://bahrain.cineco.net/amy_movie/avengers-doomsday/",
-  "https://bahrain.cineco.net/amy_movie/avengers-doomsdayinfinity/",
-  "https://bahrain.cineco.net/amy_movie/dune-part-three-2/",
-  "https://bahrain.cineco.net/amy_movie/eetha/",
+  "https://bahrain.cineco.net/amy_movie/dada-2026/",
   "https://bahrain.cineco.net/amy_movie/hadoota/",
-  "https://bahrain.cineco.net/amy_movie/hail-mary/",
-  "https://bahrain.cineco.net/amy_movie/hexed/",
+  "https://bahrain.cineco.net/amy_movie/irandu-vaanam/",
   "https://bahrain.cineco.net/amy_movie/jumanji-open-world/",
-  "https://bahrain.cineco.net/amy_movie/king/",
-  "https://bahrain.cineco.net/amy_movie/love-bite-tamil2026/",
-  "https://bahrain.cineco.net/amy_movie/mayan-beyond-the-shadows-ch1/",
-  "https://bahrain.cineco.net/amy_movie/the-angry-birds-movie-3/",
-  "https://bahrain.cineco.net/amy_movie/the-cat-in-the-hat2026/",
-  "https://bahrain.cineco.net/amy_movie/the-cat-in-the-hat2026arab/"
+  "https://bahrain.cineco.net/amy_movie/king-2026/",
+  "https://bahrain.cineco.net/amy_movie/moonwalk-2026/",
+  "https://bahrain.cineco.net/amy_movie/thagappan/",
+  "https://bahrain.cineco.net/amy_movie/the-angry-birds-movie-3-arab/",
+  "https://bahrain.cineco.net/amy_movie/the-angry-birds-movie-3/"
  ],
- "sample_page": "https://bahrain.cineco.net/amy_movie/a-mouse-hunt-for-christmas/"
+ "sample_page": "https://bahrain.cineco.net/amy_movie/al3yoon-al-sahera-alsaas/"
 }
