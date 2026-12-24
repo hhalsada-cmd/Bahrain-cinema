@@ -1,29 +1,29 @@
 {
  "pages": [
-  "1261: 88 shows from 2 show lists",
-  "1107: 86 shows from 2 show lists",
-  "1106: 79 shows from 2 show lists",
-  "1425: 62 shows from 2 show lists",
-  "1388: 37 shows from 2 show lists",
-  "1476: 28 shows from 2 show lists",
-  "1434: 14 shows from 2 show lists",
-  "1377: 7 shows from 2 show lists",
-  "1108: 76 shows from 2 show lists",
-  "1116: 33 shows from 2 show lists",
-  "1475: 15 shows from 2 show lists"
+  "1107: 80 shows from 2 show lists",
+  "1261: 78 shows from 2 show lists",
+  "1106: 73 shows from 2 show lists",
+  "1425: 56 shows from 2 show lists",
+  "1108: 69 shows from 2 show lists",
+  "1388: 34 shows from 2 show lists",
+  "1116: 31 shows from 2 show lists",
+  "1476: 25 shows from 2 show lists",
+  "1475: 14 shows from 2 show lists",
+  "1434: 11 shows from 2 show lists",
+  "1377: 6 shows from 2 show lists"
  ],
  "movies": [
-  {
-   "movie_id": 1261,
-   "content_lang_id": 1,
-   "movie_title": "The Angry Birds Movie 3",
-   "lang_name": "English",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
   {
    "movie_id": 1107,
    "content_lang_id": 1,
    "movie_title": "Jumanji: Open World",
+   "lang_name": "English",
+   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1261,
+   "content_lang_id": 1,
+   "movie_title": "The Angry Birds Movie 3",
    "lang_name": "English",
    "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
@@ -42,38 +42,17 @@
    "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
-   "movie_id": 1388,
-   "content_lang_id": 1,
-   "movie_title": "Hadoota ",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1476,
-   "content_lang_id": 1,
-   "movie_title": "Al Oyoon Al Sahera ",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1434,
-   "content_lang_id": 1,
-   "movie_title": "Eetha",
-   "lang_name": "Hindi",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1377,
-   "content_lang_id": 1,
-   "movie_title": "Hexed",
-   "lang_name": "English",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
    "lang_name": "English",
+   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1388,
+   "content_lang_id": 1,
+   "movie_title": "Hadoota ",
+   "lang_name": "Arabic",
    "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
@@ -84,11 +63,32 @@
    "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
+   "movie_id": 1476,
+   "content_lang_id": 1,
+   "movie_title": "Al Oyoon Al Sahera ",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
    "movie_id": 1475,
    "content_lang_id": 1,
    "movie_title": "A Mouse Hunt For Christmas",
    "lang_name": "English",
-   "available_dates": "2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1434,
+   "content_lang_id": 1,
+   "movie_title": "Eetha",
+   "lang_name": "Hindi",
+   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1377,
+   "content_lang_id": 1,
+   "movie_title": "Hexed",
+   "lang_name": "English",
+   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   }
  ]
 }
