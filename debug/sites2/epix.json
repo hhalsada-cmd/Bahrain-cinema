@@ -1,64 +1,50 @@
 {
  "pages": [
-  "1106: 66 shows from 2 show lists",
-  "1425: 41 shows from 2 show lists",
-  "1116: 25 shows from 2 show lists",
-  "1107: 66 shows from 2 show lists",
-  "1261: 64 shows from 2 show lists",
-  "1388: 24 shows from 2 show lists",
-  "1475: 11 shows from 2 show lists",
+  "1261: 60 shows from 2 show lists",
+  "1107: 59 shows from 2 show lists",
+  "1106: 57 shows from 2 show lists",
+  "1425: 36 shows from 2 show lists",
+  "1116: 24 shows from 2 show lists",
   "1434: 10 shows from 2 show lists",
-  "1108: 58 shows from 2 show lists",
-  "1476: 20 shows from 2 show lists",
+  "1108: 54 shows from 2 show lists",
+  "1388: 23 shows from 2 show lists",
+  "1476: 19 shows from 2 show lists",
+  "1475: 9 shows from 2 show lists",
   "1377: 5 shows from 2 show lists"
  ],
  "movies": [
   {
-   "movie_id": 1106,
+   "movie_id": 1261,
    "content_lang_id": 1,
-   "movie_title": "King",
-   "lang_name": "Hindi",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1425,
-   "content_lang_id": 1,
-   "movie_title": "Athimanoharam",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1116,
-   "content_lang_id": 1,
-   "movie_title": "Dune: Part Three",
+   "movie_title": "The Angry Birds Movie 3",
    "lang_name": "English",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1107,
    "content_lang_id": 1,
    "movie_title": "Jumanji: Open World",
    "lang_name": "English",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1261,
-   "content_lang_id": 1,
-   "movie_title": "The Angry Birds Movie 3",
-   "lang_name": "English",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1388,
-   "content_lang_id": 1,
-   "movie_title": "Hadoota ",
-   "lang_name": "Arabic",
    "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
-   "movie_id": 1475,
+   "movie_id": 1106,
    "content_lang_id": 1,
-   "movie_title": "A Mouse Hunt For Christmas",
+   "movie_title": "King",
+   "lang_name": "Hindi",
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1425,
+   "content_lang_id": 1,
+   "movie_title": "Athimanoharam",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1116,
+   "content_lang_id": 1,
+   "movie_title": "Dune: Part Three",
    "lang_name": "English",
    "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
@@ -74,14 +60,28 @@
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
    "lang_name": "English",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1388,
+   "content_lang_id": 1,
+   "movie_title": "Hadoota ",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1476,
    "content_lang_id": 1,
    "movie_title": "Al Oyoon Al Sahera ",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-25,2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1475,
+   "content_lang_id": 1,
+   "movie_title": "A Mouse Hunt For Christmas",
+   "lang_name": "English",
+   "available_dates": "2026-12-26,2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1377,
