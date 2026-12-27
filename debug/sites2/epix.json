@@ -1,23 +1,23 @@
 {
  "pages": [
-  "1261: 48 shows from 2 show lists",
-  "1107: 44 shows from 2 show lists",
   "1106: 42 shows from 2 show lists",
-  "1108: 38 shows from 2 show lists",
-  "1425: 24 shows from 2 show lists",
-  "1388: 20 shows from 2 show lists",
-  "1116: 19 shows from 2 show lists",
-  "1476: 16 shows from 2 show lists",
-  "1434: 8 shows from 2 show lists",
-  "1377: 4 shows from 2 show lists",
-  "1475: 7 shows from 2 show lists"
+  "1107: 40 shows from 2 show lists",
+  "1261: 38 shows from 2 show lists",
+  "1108: 33 shows from 2 show lists",
+  "1425: 25 shows from 2 show lists",
+  "1116: 18 shows from 2 show lists",
+  "1434: 4 shows from 2 show lists",
+  "1476: 13 shows from 2 show lists",
+  "1475: 6 shows from 2 show lists",
+  "1388: 13 shows from 2 show lists",
+  "1377: 3 shows from 2 show lists"
  ],
  "movies": [
   {
-   "movie_id": 1261,
+   "movie_id": 1106,
    "content_lang_id": 1,
-   "movie_title": "The Angry Birds Movie 3",
-   "lang_name": "English",
+   "movie_title": "King",
+   "lang_name": "Hindi",
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
@@ -28,10 +28,10 @@
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
-   "movie_id": 1106,
+   "movie_id": 1261,
    "content_lang_id": 1,
-   "movie_title": "King",
-   "lang_name": "Hindi",
+   "movie_title": "The Angry Birds Movie 3",
+   "lang_name": "English",
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
@@ -49,24 +49,10 @@
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
-   "movie_id": 1388,
-   "content_lang_id": 1,
-   "movie_title": "Hadoota ",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
    "movie_id": 1116,
    "content_lang_id": 1,
    "movie_title": "Dune: Part Three",
    "lang_name": "English",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1476,
-   "content_lang_id": 1,
-   "movie_title": "Al Oyoon Al Sahera ",
-   "lang_name": "Arabic",
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
@@ -77,10 +63,10 @@
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
-   "movie_id": 1377,
+   "movie_id": 1476,
    "content_lang_id": 1,
-   "movie_title": "Hexed",
-   "lang_name": "English",
+   "movie_title": "Al Oyoon Al Sahera ",
+   "lang_name": "Arabic",
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
   },
   {
@@ -88,7 +74,21 @@
    "content_lang_id": 1,
    "movie_title": "A Mouse Hunt For Christmas",
    "lang_name": "English",
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1388,
+   "content_lang_id": 1,
+   "movie_title": "Hadoota ",
+   "lang_name": "Arabic",
    "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1377,
+   "content_lang_id": 1,
+   "movie_title": "Hexed",
+   "lang_name": "English",
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
   }
  ]
 }
