@@ -1,78 +1,44 @@
 {
  "pages": [
-  "1106: 42 shows from 2 show lists",
-  "1107: 40 shows from 2 show lists",
-  "1261: 38 shows from 2 show lists",
-  "1108: 33 shows from 2 show lists",
-  "1425: 25 shows from 2 show lists",
-  "1116: 18 shows from 2 show lists",
-  "1434: 4 shows from 2 show lists",
-  "1476: 13 shows from 2 show lists",
-  "1475: 6 shows from 2 show lists",
-  "1388: 13 shows from 2 show lists",
-  "1377: 3 shows from 2 show lists"
+  "1476: 12 shows from 2 show lists",
+  "1106: 37 shows from 2 show lists",
+  "1261: 34 shows from 2 show lists",
+  "1116: 14 shows from 2 show lists",
+  "1388: 12 shows from 2 show lists",
+  "1475: 4 shows from 2 show lists",
+  "1434: 2 shows from 2 show lists",
+  "1107: 33 shows from 2 show lists",
+  "1108: 28 shows from 2 show lists",
+  "1425: 22 shows from 2 show lists",
+  "1377: 3 shows from 2 show lists",
+  "1485: 16 shows from 2 show lists"
  ],
  "movies": [
+  {
+   "movie_id": 1476,
+   "content_lang_id": 1,
+   "movie_title": "Al Oyoon Al Sahera ",
+   "lang_name": "Arabic",
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
+  },
   {
    "movie_id": 1106,
    "content_lang_id": 1,
    "movie_title": "King",
    "lang_name": "Hindi",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1107,
-   "content_lang_id": 1,
-   "movie_title": "Jumanji: Open World",
-   "lang_name": "English",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1261,
    "content_lang_id": 1,
    "movie_title": "The Angry Birds Movie 3",
    "lang_name": "English",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1108,
-   "content_lang_id": 1,
-   "movie_title": "Avengers: Doomsday .",
-   "lang_name": "English",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1425,
-   "content_lang_id": 1,
-   "movie_title": "Athimanoharam",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1116,
    "content_lang_id": 1,
    "movie_title": "Dune: Part Three",
-   "lang_name": "English",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1434,
-   "content_lang_id": 1,
-   "movie_title": "Eetha",
-   "lang_name": "Hindi",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1476,
-   "content_lang_id": 1,
-   "movie_title": "Al Oyoon Al Sahera ",
-   "lang_name": "Arabic",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1475,
-   "content_lang_id": 1,
-   "movie_title": "A Mouse Hunt For Christmas",
    "lang_name": "English",
    "available_dates": "2026-12-28,2026-12-29,2026-12-30"
   },
@@ -81,7 +47,42 @@
    "content_lang_id": 1,
    "movie_title": "Hadoota ",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-27,2026-12-28,2026-12-29,2026-12-30"
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1475,
+   "content_lang_id": 1,
+   "movie_title": "A Mouse Hunt For Christmas",
+   "lang_name": "English",
+   "available_dates": "2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1434,
+   "content_lang_id": 1,
+   "movie_title": "Eetha",
+   "lang_name": "Hindi",
+   "available_dates": "2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1107,
+   "content_lang_id": 1,
+   "movie_title": "Jumanji: Open World",
+   "lang_name": "English",
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1108,
+   "content_lang_id": 1,
+   "movie_title": "Avengers: Doomsday .",
+   "lang_name": "English",
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1425,
+   "content_lang_id": 1,
+   "movie_title": "Athimanoharam",
+   "lang_name": "Malayalam",
+   "available_dates": "2026-12-28,2026-12-29,2026-12-30"
   },
   {
    "movie_id": 1377,
@@ -89,6 +90,13 @@
    "movie_title": "Hexed",
    "lang_name": "English",
    "available_dates": "2026-12-28,2026-12-29,2026-12-30"
+  },
+  {
+   "movie_id": 1485,
+   "content_lang_id": 1,
+   "movie_title": "Irandu Vaanam",
+   "lang_name": "Tamil",
+   "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03"
   }
  ]
 }
