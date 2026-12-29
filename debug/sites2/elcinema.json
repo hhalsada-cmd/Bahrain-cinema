@@ -20,13 +20,13 @@
  "theaters": {
   "Vox Bahrain City Centre": {
    "chain": "VOX",
-   "pages": 3,
+   "pages": 2,
    "shows": 175
   },
   "Vox The Avenues": {
    "chain": "VOX",
-   "pages": 3,
-   "shows": 78
+   "pages": 2,
+   "shows": 74
   }
  },
  "errors": [],
