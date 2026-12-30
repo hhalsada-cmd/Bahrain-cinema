@@ -1,19 +1,18 @@
 {
  "pages": [
-  "1106: 127 shows from 2 show lists",
-  "1107: 101 shows from 2 show lists",
-  "1261: 79 shows from 2 show lists",
-  "1108: 69 shows from 2 show lists",
-  "1425: 69 shows from 2 show lists",
-  "1116: 28 shows from 2 show lists",
-  "1476: 21 shows from 2 show lists",
-  "1388: 5 shows from 2 show lists",
-  "1475: 2 shows from 2 show lists",
+  "1106: 122 shows from 2 show lists",
+  "1107: 96 shows from 2 show lists",
+  "1261: 73 shows from 2 show lists",
+  "1108: 67 shows from 2 show lists",
+  "1425: 65 shows from 2 show lists",
+  "1116: 26 shows from 2 show lists",
+  "1476: 20 shows from 2 show lists",
+  "1388: 4 shows from 2 show lists",
   "1377: 1 shows from 2 show lists",
-  "1434: 1 shows from 2 show lists",
-  "1485: 34 shows from 2 show lists",
-  "1454: 21 shows from 2 show lists",
-  "1479: 18 shows from 2 show lists"
+  "1434: 0 shows from 2 show lists",
+  "1475: 0 shows from 2 show lists",
+  "1485: 49 shows from 2 show lists",
+  "1454: 21 shows from 2 show lists"
  ],
  "movies": [
   {
@@ -21,62 +20,55 @@
    "content_lang_id": 1,
    "movie_title": "King",
    "lang_name": "Hindi",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1107,
    "content_lang_id": 1,
    "movie_title": "Jumanji: Open World",
    "lang_name": "English",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1261,
    "content_lang_id": 1,
    "movie_title": "The Angry Birds Movie 3",
    "lang_name": "English",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
    "lang_name": "English",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1425,
    "content_lang_id": 1,
    "movie_title": "Athimanoharam",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1116,
    "content_lang_id": 1,
    "movie_title": "Dune: Part Three",
    "lang_name": "English",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1476,
    "content_lang_id": 1,
    "movie_title": "Al Oyoon Al Sahera ",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1388,
    "content_lang_id": 1,
    "movie_title": "Hadoota ",
    "lang_name": "Arabic",
-   "available_dates": "2026-12-29,2026-12-30"
-  },
-  {
-   "movie_id": 1475,
-   "content_lang_id": 1,
-   "movie_title": "A Mouse Hunt For Christmas",
-   "lang_name": "English",
    "available_dates": "2026-12-30"
   },
   {
@@ -94,6 +86,13 @@
    "available_dates": "2026-12-30"
   },
   {
+   "movie_id": 1475,
+   "content_lang_id": 1,
+   "movie_title": "A Mouse Hunt For Christmas",
+   "lang_name": "English",
+   "available_dates": "2026-12-30"
+  },
+  {
    "movie_id": 1485,
    "content_lang_id": 1,
    "movie_title": "Irandu Vaanam",
@@ -106,13 +105,6 @@
    "movie_title": "Pendulum",
    "lang_name": "English",
    "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
-   "movie_id": 1479,
-   "content_lang_id": 1,
-   "movie_title": "Asareeri",
-   "lang_name": "Tamil",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   }
  ]
 }
