@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T10:45:20.300580+00:00",
- "checked": "2026-12-30T10:45:20.300580+00:00",
+ "updated": "2026-12-30T18:32:38.858214+00:00",
+ "checked": "2026-12-30T18:32:38.858214+00:00",
  "cinemas": [
   "Cineco Al Hamra",
   "Cineco Juffair",
@@ -8,21 +8,21 @@
   "Cineco Wadi Al Sail",
   "Epix Al Liwan",
   "Epix Dana Mall",
-  "Mukta A2",
+  "Mukta A2 Juffair Mall",
   "Reel Marassi Galleria",
   "Vox Bahrain City Centre",
   "Vox The Avenues"
  ],
  "health": {
   "Mukta A2": {
-   "status": "fallback",
-   "shows": 23,
-   "days": 1,
-   "last_day": "2026-12-30",
+   "status": "ok",
+   "shows": 61,
+   "days": 3,
+   "last_day": "2027-01-01",
    "cinemas": [
-    "Mukta A2"
+    "Mukta A2 Juffair Mall"
    ],
-   "note": "Direct scraper failed"
+   "note": ""
   },
   "Cineco": {
    "status": "ok",
@@ -39,7 +39,7 @@
   },
   "Epix": {
    "status": "ok",
-   "shows": 482,
+   "shows": 443,
    "days": 7,
    "last_day": "2027-01-05",
    "cinemas": [
@@ -50,7 +50,7 @@
   },
   "Reel": {
    "status": "ok",
-   "shows": 237,
+   "shows": 219,
    "days": 7,
    "last_day": "2027-01-05",
    "cinemas": [
@@ -60,7 +60,7 @@
   },
   "VOX": {
    "status": "fallback",
-   "shows": 125,
+   "shows": 126,
    "days": 1,
    "last_day": "2026-12-30",
    "cinemas": [
@@ -80,993 +80,6 @@
  },
  "movies": [
   {
-   "id": "athimanoharam",
-   "title": "Athi Mano Haram",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/ATHI-MANO-HARAM-1.jpg",
-   "lang": [
-    "Malayalam"
-   ],
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "indian": true,
-   "shows": [
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-12-30",
-     "time": "10:30 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-12-30",
-     "time": "12:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-12-30",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-12-30",
-     "time": "7:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-12-30",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Seef",
-     "date": "2026-12-30",
-     "time": "12:30 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "11:00 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "1:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-30",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-30",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Wadi Al Sail",
-     "date": "2026-12-30",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-12-30",
-     "time": "10:30 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-12-30",
-     "time": "1:45 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-12-30",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-12-30",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Al Hamra",
-     "date": "2026-12-30",
-     "time": "12:15 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "7:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "2:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "9:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "11:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "4:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "8:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "9:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "6:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "2:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "11:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "5:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "1:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "10:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "1:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "11:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "9:30 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "4:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "11:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "2:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "9:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "6:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "1:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "1:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "11:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "4:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "9:30 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "11:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "9:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "2:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "6:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "11:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "4:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "1:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "11:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "1:00 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "2:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "6:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "9:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "9:30 am",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "4:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "11:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "1:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "9:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "6:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "2:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "9:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "2:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "6:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "1:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "11:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "4:30 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-31",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-31",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2027-01-01",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-01",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2027-01-02",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-02",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2027-01-03",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-03",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2027-01-04",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-04",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2027-01-05",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-05",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "1:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "3:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "5:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "8:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "10:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "11:59 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-30",
-     "time": "9:50 am",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-30",
-     "time": "1:25 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-30",
-     "time": "5:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-30",
-     "time": "8:35 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
    "id": "avengersdoomsday",
    "title": "Avengers: Doomsday .",
    "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/AVENGERS-DOOMSDAY-1-1.jpg",
@@ -1081,6 +94,46 @@
    ],
    "indian": false,
    "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
@@ -1223,46 +276,6 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "2:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "1:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-30",
      "time": "10:45 pm",
@@ -1274,76 +287,6 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "5:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "6:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "10:30 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "5:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "2:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2026-12-31",
      "time": "2:00 pm",
      "exp": "Standard",
@@ -1383,9 +326,49 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Al Liwan",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "7:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
      "date": "2027-01-01",
-     "time": "5:00 pm",
+     "time": "12:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1416,26 +399,6 @@
      "cinema": "Epix Dana Mall",
      "date": "2027-01-01",
      "time": "3:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "8:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1463,9 +426,29 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
      "date": "2027-01-02",
-     "time": "12:00 pm",
+     "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1486,16 +469,6 @@
      "cinema": "Epix Al Liwan",
      "date": "2027-01-02",
      "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
-     "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1525,6 +498,16 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-02",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
      "time": "6:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
@@ -1546,6 +529,56 @@
      "cinema": "Epix Dana Mall",
      "date": "2027-01-02",
      "time": "3:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "12:00 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1563,56 +596,6 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "3:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "12:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-03",
      "time": "7:30 pm",
@@ -1643,6 +626,16 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "12:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
      "time": "10:30 pm",
@@ -1656,16 +649,6 @@
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
      "time": "7:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "12:00 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1723,16 +706,6 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-04",
      "time": "12:00 am",
@@ -1755,7 +728,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-05",
-     "time": "10:30 pm",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
      "price": null,
@@ -1795,6 +768,16 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-05",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
      "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1108/1/",
@@ -1812,22 +795,12 @@
      "src": "direct"
     },
     {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "4:00 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "7:15 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1446/1/",
      "price": null,
      "src": "direct"
     },
@@ -1845,36 +818,6 @@
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-12-30",
-     "time": "2:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "5:50 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
      "time": "11:20 pm",
      "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
@@ -2430,16 +1373,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-05",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "1:15 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -2695,16 +1628,6 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "11:45 am",
-     "exp": "MAX (Infinity Vision)",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-30",
      "time": "3:00 pm",
      "exp": "MAX (Infinity Vision)",
      "book": null,
@@ -2735,7 +1658,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "4:30 pm",
+     "time": "4:15 pm",
      "exp": "THEATRE",
      "book": null,
      "price": null,
@@ -2745,7 +1668,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "6:45 pm",
+     "time": "7:25 pm",
      "exp": "THEATRE",
      "book": null,
      "price": null,
@@ -2755,17 +1678,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "8:00 pm",
-     "exp": "THEATRE",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-30",
-     "time": "10:30 pm",
+     "time": "11:00 pm",
      "exp": "THEATRE",
      "book": null,
      "price": null,
@@ -2785,7 +1698,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "4:25 pm",
+     "time": "7:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -2795,7 +1708,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "7:35 pm",
+     "time": "10:15 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -2805,7 +1718,7 @@
   },
   {
    "id": "jumanjiopenworld",
-   "title": "Jumanji: Open World",
+   "title": "Jumanji : Open World",
    "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/JUMANJI-OPEN-WORLD.jpg",
    "lang": [
     "English"
@@ -2818,6 +1731,76 @@
    ],
    "indian": false,
    "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "7:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "12:30 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "7:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "12:30 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
@@ -3002,26 +1985,6 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-30",
-     "time": "2:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
      "time": "9:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
@@ -3030,36 +1993,6 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-30",
      "time": "11:00 pm",
@@ -3070,149 +2003,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "8:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-30",
      "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "10:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "11:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "6:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "6:35 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "11:00 am",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3230,9 +2023,169 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "11:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "8:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "6:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "1:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "11:30 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-01",
-     "time": "11:30 pm",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "11:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "6:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "8:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3262,17 +2215,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-01",
-     "time": "11:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "7:45 pm",
+     "time": "3:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3292,27 +2235,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-01",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "6:15 pm",
+     "time": "7:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3322,7 +2245,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-01",
-     "time": "11:00 am",
+     "time": "11:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3332,17 +2255,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-01",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "4:00 pm",
+     "time": "9:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3362,7 +2275,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-01",
-     "time": "9:00 pm",
+     "time": "4:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3371,8 +2284,18 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
+     "date": "2027-01-01",
      "time": "11:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-02",
+     "time": "5:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3392,7 +2315,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-02",
-     "time": "8:45 pm",
+     "time": "1:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3402,7 +2325,87 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-02",
-     "time": "5:15 pm",
+     "time": "6:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-02",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-02",
+     "time": "8:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3431,128 +2434,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
-     "time": "6:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "6:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
-     "time": "7:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
      "date": "2027-01-03",
      "time": "1:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
-     "time": "6:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3572,27 +2455,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-03",
-     "time": "4:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "9:00 pm",
+     "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3612,7 +2475,37 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2027-01-03",
-     "time": "6:30 pm",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-03",
+     "time": "6:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-03",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3630,39 +2523,39 @@
     },
     {
      "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-03",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-03",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
-     "time": "8:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "4:00 pm",
+     "time": "6:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3680,29 +2573,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "6:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
-     "time": "3:45 pm",
+     "time": "8:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3722,7 +2595,57 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
-     "time": "5:15 pm",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "6:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3732,7 +2655,77 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
-     "time": "6:15 pm",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
+     "time": "7:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3752,47 +2745,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-05",
-     "time": "3:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
      "time": "6:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "1:15 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "6:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "7:45 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3810,39 +2763,9 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
+     "cinema": "Epix Al Liwan",
      "date": "2027-01-05",
-     "time": "9:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "4:00 pm",
+     "time": "1:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1107/1/",
      "price": null,
@@ -3852,48 +2775,8 @@
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
      "date": "2026-12-30",
-     "time": "3:30 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
      "time": "12:40 am",
      "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "1:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "4:20 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Standard",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
      "price": null,
      "src": "direct"
@@ -4397,36 +3280,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-05",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "6:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "9:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "11:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -4572,16 +3425,6 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-30",
      "time": "2:35 pm",
      "exp": "Standard",
      "book": null,
@@ -4593,6 +3436,16 @@
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
      "time": "3:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-30",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -4622,7 +3475,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "9:00 pm",
+     "time": "9:10 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -4633,6 +3486,16 @@
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
      "time": "10:20 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-30",
+     "time": "11:45 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -4662,7 +3525,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "7:30 pm",
+     "time": "10:35 pm",
      "exp": "THEATRE",
      "book": null,
      "price": null,
@@ -4672,7 +3535,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "10:00 pm",
+     "time": "11:30 pm",
      "exp": "THEATRE",
      "book": null,
      "price": null,
@@ -4682,7 +3545,7 @@
   },
   {
    "id": "king",
-   "title": "KING",
+   "title": "King",
    "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/KING.jpg",
    "lang": [
     "Hindi"
@@ -4693,6 +3556,126 @@
    ],
    "indian": true,
    "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-30",
+     "time": "10:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-30",
+     "time": "11:45 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "11:15 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "12:30 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "3:45 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "11:15 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "12:30 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
     {
      "chain": "Cineco",
      "cinema": "Cineco Seef",
@@ -4937,77 +3920,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-30",
-     "time": "2:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
      "time": "10:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "6:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "4:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "8:00 pm",
-     "exp": "XL",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "3:00 pm",
-     "exp": "VIP",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "5:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
      "price": null,
@@ -5188,6 +4101,16 @@
      "cinema": "Epix Al Liwan",
      "date": "2026-12-31",
      "time": "9:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:15 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
      "price": null,
@@ -6000,26 +4923,6 @@
      "time": "12:00 am",
      "exp": "XL",
      "book": "https://www.epixcinemas.com/now-showing-booking/1106/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "3:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "7:40 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
      "price": null,
      "src": "direct"
     },
@@ -6332,66 +5235,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-05",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "2:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "4:15 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "6:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "8:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "10:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "11:45 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -6487,16 +5330,6 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox The Avenues",
-     "date": "2026-12-30",
      "time": "4:00 pm",
      "exp": "Standard",
      "book": null,
@@ -6531,6 +5364,46 @@
    ],
    "indian": false,
    "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "10:00 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
     {
      "chain": "Cineco",
      "cinema": "Cineco Wadi Al Sail",
@@ -6703,60 +5576,10 @@
     },
     {
      "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "5:15 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "3:00 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-30",
      "time": "10:00 pm",
      "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "7:45 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "3:15 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "4:20 pm",
-     "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
      "price": null,
      "src": "direct"
@@ -6774,88 +5597,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "7:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "5:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
      "date": "2026-12-31",
-     "time": "8:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "8:15 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "6:00 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "3:45 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "1:30 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "6:00 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "3:30 pm",
+     "time": "10:30 am",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
      "price": null,
@@ -6875,7 +5618,77 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-31",
-     "time": "10:30 am",
+     "time": "3:30 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "6:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "8:30 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "1:30 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "3:45 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "6:00 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "8:15 pm",
+     "exp": "KINDER",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "1:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
      "price": null,
@@ -6906,16 +5719,6 @@
      "cinema": "Epix Al Liwan",
      "date": "2027-01-01",
      "time": "3:45 pm",
-     "exp": "KINDER",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "1:30 pm",
      "exp": "KINDER",
      "book": "https://www.epixcinemas.com/now-showing-booking/1261/1/",
      "price": null,
@@ -7344,26 +6147,6 @@
     {
      "chain": "Reel",
      "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "3:20 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "5:30 pm",
-     "exp": "Standard",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
      "date": "2026-12-31",
      "time": "11:00 am",
      "exp": "Standard",
@@ -7600,26 +6383,6 @@
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-05",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "1:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "4:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     },
     {
      "chain": "VOX",
@@ -7800,12 +6563,1009 @@
      "book": null,
      "price": null,
      "src": "elcinema"
+    }
+   ]
+  },
+  {
+   "id": "athimanoharam",
+   "title": "Athi Mano Haram",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/ATHI-MANO-HARAM-1.jpg",
+   "lang": [
+    "Malayalam"
+   ],
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-30",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-30",
+     "time": "11:59 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "10:15 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "1:45 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "7:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "8:45 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "12:15 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "10:15 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "12:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-12-30",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-12-30",
+     "time": "12:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-12-30",
+     "time": "4:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-12-30",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-12-30",
+     "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Seef",
+     "date": "2026-12-30",
+     "time": "12:30 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "1:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "8:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-12-30",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-12-30",
+     "time": "3:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-12-30",
+     "time": "7:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Wadi Al Sail",
+     "date": "2026-12-30",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-12-30",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-12-30",
+     "time": "1:45 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-12-30",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-12-30",
+     "time": "8:45 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Al Hamra",
+     "date": "2026-12-30",
+     "time": "12:15 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-30",
+     "time": "11:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-30",
+     "time": "9:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "1:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "5:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "8:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "11:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "2:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "6:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "9:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "4:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "9:30 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "1:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "11:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "6:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "9:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "2:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "11:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "11:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "4:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "1:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "9:30 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "11:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "1:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "6:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "2:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "9:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "2:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "6:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "11:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "9:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "9:30 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "4:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "1:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "11:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "1:00 am",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "1:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "9:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "6:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "2:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "4:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "11:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "9:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "4:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "2:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "6:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "8:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "1:00 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "11:30 pm",
+     "exp": "XL",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1425/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2026-12-31",
+     "time": "7:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-31",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2027-01-01",
+     "time": "7:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-01",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2027-01-02",
+     "time": "7:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-02",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2027-01-03",
+     "time": "7:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-03",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2027-01-04",
+     "time": "7:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-04",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Reel",
+     "cinema": "Reel Marassi Galleria",
+     "date": "2027-01-05",
+     "time": "7:40 pm",
+     "exp": "Standard",
+     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2027-01-05",
+     "price": null,
+     "src": "direct"
     },
     {
      "chain": "VOX",
-     "cinema": "Vox The Avenues",
+     "cinema": "Vox Bahrain City Centre",
      "date": "2026-12-30",
-     "time": "9:10 pm",
+     "time": "9:50 am",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-30",
+     "time": "1:25 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-30",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-30",
+     "time": "8:35 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -7832,26 +7592,6 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-30",
-     "time": "8:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "5:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
      "time": "10:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
@@ -7861,8 +7601,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "8:00 pm",
+     "date": "2026-12-31",
+     "time": "2:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
      "price": null,
@@ -7872,17 +7612,7 @@
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
      "date": "2026-12-31",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "7:00 pm",
+     "time": "7:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
      "price": null,
@@ -7903,6 +7633,16 @@
      "cinema": "Epix Al Liwan",
      "date": "2026-12-31",
      "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "3:25 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
      "price": null,
@@ -7931,8 +7671,18 @@
     {
      "chain": "Epix",
      "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "time": "3:25 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-02",
+     "time": "1:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
      "price": null,
@@ -7951,18 +7701,8 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
+     "date": "2027-01-03",
      "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "3:25 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
      "price": null,
@@ -7982,7 +7722,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-03",
-     "time": "1:30 pm",
+     "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
      "price": null,
@@ -7991,7 +7731,7 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
+     "date": "2027-01-04",
      "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
@@ -8021,7 +7761,17 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2027-01-04",
+     "date": "2027-01-05",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
      "time": "6:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
@@ -8035,36 +7785,6 @@
      "time": "3:25 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "6:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "1:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1116/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "6:20 pm",
-     "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
      "price": null,
      "src": "direct"
     },
@@ -8074,36 +7794,6 @@
      "date": "2026-12-30",
      "time": "9:30 pm",
      "exp": "Platinum Suites",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "2:15 pm",
-     "exp": "IMAX",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "5:15 pm",
-     "exp": "IMAX",
-     "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Reel",
-     "cinema": "Reel Marassi Galleria",
-     "date": "2026-12-30",
-     "time": "8:15 pm",
-     "exp": "IMAX",
      "book": "https://www.reelcinemas.com/en-bh/showtime/?date=2026-12-30",
      "price": null,
      "src": "direct"
@@ -8672,8 +8362,38 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-30",
      "time": "6:00 pm",
      "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-30",
+     "time": "6:50 pm",
+     "exp": "THEATRE",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-30",
+     "time": "8:20 pm",
+     "exp": "THEATRE",
      "book": null,
      "price": null,
      "src": "elcinema"
@@ -8700,36 +8420,6 @@
      "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://q-tickets.com/MovieDetailsList/46394/hadoota-arabic",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "3:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "2:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1388/1/",
      "price": null,
      "src": "direct"
     },
@@ -8797,7 +8487,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "2:25 pm",
+     "time": "8:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -8823,37 +8513,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2026-12-30",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
-     "time": "4:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
      "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-30",
-     "time": "6:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
      "price": null,
@@ -8903,16 +8563,6 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-01",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
      "time": "9:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
@@ -8922,6 +8572,16 @@
     {
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
      "date": "2027-01-02",
      "time": "4:30 pm",
      "exp": "Standard",
@@ -8963,7 +8623,7 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
-     "time": "4:30 pm",
+     "time": "11:00 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
      "price": null,
@@ -8973,16 +8633,6 @@
      "chain": "Epix",
      "cinema": "Epix Al Liwan",
      "date": "2027-01-04",
-     "time": "11:00 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
      "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
@@ -8994,6 +8644,16 @@
      "cinema": "Epix Al Liwan",
      "date": "2027-01-05",
      "time": "11:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
+     "time": "4:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1476/1/",
      "price": null,
@@ -9053,7 +8713,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "12:25 pm",
+     "time": "1:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -9063,7 +8723,7 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "4:55 pm",
+     "time": "6:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -9073,7 +8733,17 @@
      "chain": "VOX",
      "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "10:40 pm",
+     "time": "9:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox The Avenues",
+     "date": "2026-12-30",
+     "time": "10:30 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -9082,101 +8752,214 @@
    ]
   },
   {
-   "id": "dada",
-   "title": "DADA",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/DADA.jpg",
-   "lang": [
-    "Telugu"
-   ],
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "indian": true,
-   "shows": [
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "2:00 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46557/dada-telugu",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "8:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46557/dada-telugu",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "1:15 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
-   "id": "hexed",
-   "title": "Hexed",
-   "poster": "https://images.epixcinemas.com/S3/uploads/gallery/1793462341171-hexed__official_poster__in_cinemas_nov_26.jpg",
+   "id": "pendulum",
+   "title": "Pendulum",
+   "poster": "https://images.epixcinemas.com/S3/uploads/gallery/1795521153965-p33961207_v_v12_aa.jpg",
    "lang": [
     "English"
    ],
    "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy",
-    "Family"
+    "Horror",
+    "Mystery",
+    "Thriller"
    ],
    "indian": false,
    "shows": [
     {
      "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
      "cinema": "Epix Al Liwan",
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "time": "2:45 pm",
      "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1377/1/",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "5:00 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-01",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-02",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-02",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-01",
+     "time": "1:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-03",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-03",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-02",
+     "time": "1:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-04",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-04",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-03",
+     "time": "1:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
+     "time": "2:45 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Al Liwan",
+     "date": "2027-01-05",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-04",
+     "time": "1:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2027-01-05",
+     "time": "1:00 am",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
      "price": null,
      "src": "direct"
     },
     {
      "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
+     "cinema": "Vox The Avenues",
      "date": "2026-12-30",
-     "time": "12:00 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-30",
-     "time": "2:15 pm",
-     "exp": "Standard",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "VOX",
-     "cinema": "Vox Bahrain City Centre",
-     "date": "2026-12-30",
-     "time": "4:30 pm",
+     "time": "11:00 pm",
      "exp": "Standard",
      "book": null,
      "price": null,
@@ -9199,12 +8982,162 @@
    "indian": true,
    "shows": [
     {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
      "date": "2026-12-30",
-     "time": "7:00 pm",
+     "time": "9:00 pm",
      "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1485/1/",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-30",
+     "time": "10:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-30",
+     "time": "12:05 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "10:30 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "3:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "9:15 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "10:00 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "1:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "7:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "10:30 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
      "price": null,
      "src": "direct"
     },
@@ -9243,6 +9176,16 @@
      "cinema": "Epix Dana Mall",
      "date": "2026-12-31",
      "time": "4:10 pm",
+     "exp": "Standard",
+     "book": "https://www.epixcinemas.com/now-showing-booking/1485/1/",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Epix",
+     "cinema": "Epix Dana Mall",
+     "date": "2026-12-31",
+     "time": "10:30 pm",
      "exp": "Standard",
      "book": "https://www.epixcinemas.com/now-showing-booking/1485/1/",
      "price": null,
@@ -9647,275 +9590,6 @@
      "book": "https://www.epixcinemas.com/now-showing-booking/1485/1/",
      "price": null,
      "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "7:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "10:00 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
-    }
-   ]
-  },
-  {
-   "id": "pendulum",
-   "title": "Pendulum",
-   "poster": "https://images.epixcinemas.com/S3/uploads/gallery/1795521153965-p33961207_v_v12_aa.jpg",
-   "lang": [
-    "English"
-   ],
-   "genres": [
-    "Horror"
-   ],
-   "indian": false,
-   "shows": [
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2026-12-31",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2026-12-31",
-     "time": "4:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-01",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-02",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-01",
-     "time": "1:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-03",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-02",
-     "time": "1:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-04",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-04",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-03",
-     "time": "1:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "2:45 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Al Liwan",
-     "date": "2027-01-05",
-     "time": "10:30 pm",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-04",
-     "time": "1:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Epix",
-     "cinema": "Epix Dana Mall",
-     "date": "2027-01-05",
-     "time": "1:00 am",
-     "exp": "Standard",
-     "book": "https://www.epixcinemas.com/now-showing-booking/1454/1/",
-     "price": null,
-     "src": "direct"
-    }
-   ]
-  },
-  {
-   "id": "thagappan",
-   "title": "Thagappan",
-   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/THAGAPPAN.jpg",
-   "lang": [
-    "Tamil"
-   ],
-   "genres": [
-    "Drama",
-    "Family"
-   ],
-   "indian": true,
-   "shows": [
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "11:00 am",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46553/thagappan-tamil",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "5:15 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46553/thagappan-tamil",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Cineco",
-     "cinema": "Cineco Juffair",
-     "date": "2026-12-30",
-     "time": "11:30 pm",
-     "exp": "Standard",
-     "book": "https://www.q-tickets.com/MovieDetailsList/46553/thagappan-tamil",
-     "price": null,
-     "src": "direct"
-    },
-    {
-     "chain": "Mukta A2",
-     "cinema": "Mukta A2",
-     "date": "2026-12-30",
-     "time": "3:30 pm",
-     "exp": "Gold",
-     "book": null,
-     "price": null,
-     "src": "elcinema"
     }
    ]
   },
@@ -9948,6 +9622,85 @@
      "book": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
      "price": null,
      "src": "direct"
+    }
+   ]
+  },
+  {
+   "id": "dada",
+   "title": "DADA",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/DADA.jpg",
+   "lang": [
+    "Telugu"
+   ],
+   "genres": [],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "2:00 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46557/dada-telugu",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "8:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46557/dada-telugu",
+     "price": null,
+     "src": "direct"
+    }
+   ]
+  },
+  {
+   "id": "hexed",
+   "title": "Hexed",
+   "poster": "https://media0110.elcinema.com/uploads/_150x200_9f288bc6e4200501a2a0eedbc2b1196371446fbb46a866ccf1a91451562d23ab.jpg",
+   "lang": [
+    "English"
+   ],
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "indian": false,
+   "shows": [
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-30",
+     "time": "12:00 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-30",
+     "time": "2:15 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
+    },
+    {
+     "chain": "VOX",
+     "cinema": "Vox Bahrain City Centre",
+     "date": "2026-12-30",
+     "time": "4:30 pm",
+     "exp": "Standard",
+     "book": null,
+     "price": null,
+     "src": "elcinema"
     }
    ]
   },
@@ -9988,6 +9741,78 @@
      "time": "11:30 pm",
      "exp": "Standard",
      "book": "https://www.q-tickets.com/MovieDetailsList/46559/moonwalk-tamil",
+     "price": null,
+     "src": "direct"
+    }
+   ]
+  },
+  {
+   "id": "mysaa",
+   "title": "Mysaa",
+   "poster": null,
+   "lang": [],
+   "genres": [],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "10:15 am",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Mukta A2",
+     "cinema": "Mukta A2 Juffair Mall",
+     "date": "2027-01-01",
+     "time": "6:00 pm",
+     "exp": "Standard",
+     "book": "https://www.muktaa2cinemas.com/bahrain",
+     "price": null,
+     "src": "direct"
+    }
+   ]
+  },
+  {
+   "id": "thagappan",
+   "title": "Thagappan",
+   "poster": "https://bahrain.cineco.net/wp-content/uploads/2026/12/THAGAPPAN.jpg",
+   "lang": [
+    "Tamil"
+   ],
+   "genres": [],
+   "indian": true,
+   "shows": [
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "11:00 am",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46553/thagappan-tamil",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "5:15 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46553/thagappan-tamil",
+     "price": null,
+     "src": "direct"
+    },
+    {
+     "chain": "Cineco",
+     "cinema": "Cineco Juffair",
+     "date": "2026-12-30",
+     "time": "11:30 pm",
+     "exp": "Standard",
+     "book": "https://www.q-tickets.com/MovieDetailsList/46553/thagappan-tamil",
      "price": null,
      "src": "direct"
     }

@@ -1,18 +1,16 @@
 {
  "pages": [
-  "1106: 122 shows from 2 show lists",
-  "1107: 96 shows from 2 show lists",
-  "1261: 73 shows from 2 show lists",
-  "1108: 67 shows from 2 show lists",
-  "1425: 65 shows from 2 show lists",
-  "1116: 26 shows from 2 show lists",
-  "1476: 20 shows from 2 show lists",
-  "1388: 4 shows from 2 show lists",
-  "1377: 1 shows from 2 show lists",
-  "1434: 0 shows from 2 show lists",
-  "1475: 0 shows from 2 show lists",
+  "1106: 116 shows from 2 show lists",
+  "1107: 90 shows from 2 show lists",
+  "1261: 66 shows from 2 show lists",
+  "1425: 60 shows from 2 show lists",
+  "1476: 17 shows from 2 show lists",
+  "1388: 1 shows from 2 show lists",
+  "1108: 60 shows from 2 show lists",
   "1485: 49 shows from 2 show lists",
-  "1454: 21 shows from 2 show lists"
+  "1116: 23 shows from 2 show lists",
+  "1454: 22 shows from 2 show lists",
+  "1446: 1 shows from 2 show lists"
  ],
  "movies": [
   {
@@ -37,24 +35,10 @@
    "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
-   "movie_id": 1108,
-   "content_lang_id": 1,
-   "movie_title": "Avengers: Doomsday .",
-   "lang_name": "English",
-   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
    "movie_id": 1425,
    "content_lang_id": 1,
    "movie_title": "Athimanoharam",
    "lang_name": "Malayalam",
-   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
-   "movie_id": 1116,
-   "content_lang_id": 1,
-   "movie_title": "Dune: Part Three",
-   "lang_name": "English",
    "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
@@ -72,25 +56,11 @@
    "available_dates": "2026-12-30"
   },
   {
-   "movie_id": 1377,
+   "movie_id": 1108,
    "content_lang_id": 1,
-   "movie_title": "Hexed",
+   "movie_title": "Avengers: Doomsday .",
    "lang_name": "English",
-   "available_dates": "2026-12-30"
-  },
-  {
-   "movie_id": 1434,
-   "content_lang_id": 1,
-   "movie_title": "Eetha",
-   "lang_name": "Hindi",
-   "available_dates": "2026-12-30"
-  },
-  {
-   "movie_id": 1475,
-   "content_lang_id": 1,
-   "movie_title": "A Mouse Hunt For Christmas",
-   "lang_name": "English",
-   "available_dates": "2026-12-30"
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1485,
@@ -100,11 +70,25 @@
    "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
+   "movie_id": 1116,
+   "content_lang_id": 1,
+   "movie_title": "Dune: Part Three",
+   "lang_name": "English",
+   "available_dates": "2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
    "movie_id": 1454,
    "content_lang_id": 1,
    "movie_title": "Pendulum",
    "lang_name": "English",
    "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1446,
+   "content_lang_id": 1,
+   "movie_title": "Avengers: Doomsday ",
+   "lang_name": "English",
+   "available_dates": "2026-12-31"
   }
  ]
 }
