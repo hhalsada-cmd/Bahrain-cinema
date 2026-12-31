@@ -2,9 +2,9 @@
  "pages": [
   {
    "step": "goto",
-   "arg": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
+   "arg": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
    "status": 403,
-   "url": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
+   "url": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
    "title": "403 Forbidden",
    "text": "403 Forbidden",
    "links": []
@@ -12,7 +12,7 @@
  ],
  "calls": [
   {
-   "url": "https://www.q-tickets.com/MovieDetailsList/46572/al3yoon-al-sahera-arabic",
+   "url": "https://www.q-tickets.com/MovieDetailsList/46360/athimanoharam-malayalam",
    "method": "GET",
    "status": 403,
    "type": "text/html",

@@ -1,14 +1,14 @@
 {
  "pages": [
-  "1106: 108 shows from 2 show lists",
-  "1107: 85 shows from 2 show lists",
-  "1261: 62 shows from 2 show lists",
-  "1108: 58 shows from 2 show lists",
-  "1425: 56 shows from 2 show lists",
-  "1485: 45 shows from 2 show lists",
-  "1116: 22 shows from 2 show lists",
-  "1454: 22 shows from 2 show lists",
-  "1476: 16 shows from 2 show lists"
+  "1106: 99 shows from 2 show lists",
+  "1107: 76 shows from 2 show lists",
+  "1108: 53 shows from 2 show lists",
+  "1485: 44 shows from 2 show lists",
+  "1454: 20 shows from 2 show lists",
+  "1476: 15 shows from 2 show lists",
+  "1261: 55 shows from 2 show lists",
+  "1425: 50 shows from 2 show lists",
+  "1116: 18 shows from 2 show lists"
  ],
  "movies": [
   {
@@ -26,13 +26,6 @@
    "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
-   "movie_id": 1261,
-   "content_lang_id": 1,
-   "movie_title": "The Angry Birds Movie 3",
-   "lang_name": "English",
-   "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
@@ -40,24 +33,10 @@
    "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
-   "movie_id": 1425,
-   "content_lang_id": 1,
-   "movie_title": "Athimanoharam",
-   "lang_name": "Malayalam",
-   "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
    "movie_id": 1485,
    "content_lang_id": 1,
    "movie_title": "Irandu Vaanam",
    "lang_name": "Tamil",
-   "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
-   "movie_id": 1116,
-   "content_lang_id": 1,
-   "movie_title": "Dune: Part Three",
-   "lang_name": "English",
    "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
@@ -73,6 +52,27 @@
    "movie_title": "Al Oyoon Al Sahera ",
    "lang_name": "Arabic",
    "available_dates": "2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1261,
+   "content_lang_id": 1,
+   "movie_title": "The Angry Birds Movie 3",
+   "lang_name": "English",
+   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1425,
+   "content_lang_id": 1,
+   "movie_title": "Athimanoharam",
+   "lang_name": "Malayalam",
+   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1116,
+   "content_lang_id": 1,
+   "movie_title": "Dune: Part Three",
+   "lang_name": "English",
+   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   }
  ]
 }
