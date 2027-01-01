@@ -3,9 +3,22 @@
   {
    "step": "goto",
    "arg": "https://bhr.voxcinemas.com/movies/whats-on",
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://bhr.voxcinemas.com/movies/whats-on\", waiting until \"domcontentloaded\"\n"
+   "status": 403,
+   "url": "https://bhr.voxcinemas.com/movies/whats-on",
+   "title": "Access Denied",
+   "text": "Access Denied\nYou don't have permission to access \"http://bhr.voxcinemas.com/movies/whats-on\" on this server.\n\nReference #18.596bdc17.1798801334.c184489\n\nhttps://errors.edgesuite.net/18.596bdc17.1798801334.c184489",
+   "links": []
   }
  ],
- "calls": [],
+ "calls": [
+  {
+   "url": "https://bhr.voxcinemas.com/movies/whats-on",
+   "method": "GET",
+   "status": 403,
+   "type": "text/html",
+   "post": "",
+   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;bhr&#46;voxcinemas&#46;com&#47;movies&#47;whats&#45;on\" on this server.<P>\nReference&#32;&#35;18&#46;596bdc17&#46;1798801334&#46;c184489\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;596bdc17&#46;1798801334&#46;c184489</P>\n</BODY>\n</HTML>\n"
+  }
+ ],
  "failed": []
 }
