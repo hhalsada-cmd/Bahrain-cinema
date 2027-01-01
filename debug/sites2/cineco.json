@@ -1,3 +1,17 @@
 {
- "films": []
+ "films": [
+  "https://bahrain.cineco.net/amy_movie/athi-mano-haram/",
+  "https://bahrain.cineco.net/amy_movie/avengers-doomsday/",
+  "https://bahrain.cineco.net/amy_movie/golmaal-5/",
+  "https://bahrain.cineco.net/amy_movie/hexed/",
+  "https://bahrain.cineco.net/amy_movie/irandu-vaanam/",
+  "https://bahrain.cineco.net/amy_movie/jumanji-open-world/",
+  "https://bahrain.cineco.net/amy_movie/king-2026/",
+  "https://bahrain.cineco.net/amy_movie/mysaa/",
+  "https://bahrain.cineco.net/amy_movie/november-1963/",
+  "https://bahrain.cineco.net/amy_movie/pendulum/",
+  "https://bahrain.cineco.net/amy_movie/reality/",
+  "https://bahrain.cineco.net/amy_movie/the-angry-birds-movie-3/"
+ ],
+ "sample_page": "https://bahrain.cineco.net/amy_movie/athi-mano-haram/"
 }
