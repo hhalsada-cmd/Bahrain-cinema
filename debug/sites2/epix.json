@@ -1,14 +1,14 @@
 {
  "pages": [
-  "1106: 83 shows from 2 show lists",
-  "1107: 66 shows from 2 show lists",
-  "1261: 48 shows from 2 show lists",
-  "1485: 48 shows from 2 show lists",
-  "1108: 44 shows from 2 show lists",
-  "1454: 13 shows from 2 show lists",
-  "1425: 31 shows from 2 show lists",
-  "1476: 11 shows from 2 show lists",
-  "1116: 15 shows from 2 show lists"
+  "1106: 77 shows from 2 show lists",
+  "1107: 62 shows from 2 show lists",
+  "1108: 41 shows from 2 show lists",
+  "1425: 29 shows from 2 show lists",
+  "1476: 10 shows from 2 show lists",
+  "1261: 46 shows from 2 show lists",
+  "1485: 41 shows from 2 show lists",
+  "1116: 15 shows from 2 show lists",
+  "1454: 11 shows from 2 show lists"
  ],
  "movies": [
   {
@@ -16,61 +16,61 @@
    "content_lang_id": 1,
    "movie_title": "King",
    "lang_name": "Hindi",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1107,
    "content_lang_id": 1,
    "movie_title": "Jumanji: Open World",
    "lang_name": "English",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
-   "movie_id": 1261,
-   "content_lang_id": 1,
-   "movie_title": "The Angry Birds Movie 3",
-   "lang_name": "English",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
-   "movie_id": 1485,
-   "content_lang_id": 1,
-   "movie_title": "Irandu Vaanam",
-   "lang_name": "Tamil",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1108,
    "content_lang_id": 1,
    "movie_title": "Avengers: Doomsday .",
    "lang_name": "English",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
-  },
-  {
-   "movie_id": 1454,
-   "content_lang_id": 1,
-   "movie_title": "Pendulum",
-   "lang_name": "English",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1425,
    "content_lang_id": 1,
    "movie_title": "Athimanoharam",
    "lang_name": "Malayalam",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1476,
    "content_lang_id": 1,
    "movie_title": "Al Oyoon Al Sahera ",
    "lang_name": "Arabic",
-   "available_dates": "2027-01-01,2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1261,
+   "content_lang_id": 1,
+   "movie_title": "The Angry Birds Movie 3",
+   "lang_name": "English",
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1485,
+   "content_lang_id": 1,
+   "movie_title": "Irandu Vaanam",
+   "lang_name": "Tamil",
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   },
   {
    "movie_id": 1116,
    "content_lang_id": 1,
    "movie_title": "Dune: Part Three",
+   "lang_name": "English",
+   "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
+  },
+  {
+   "movie_id": 1454,
+   "content_lang_id": 1,
+   "movie_title": "Pendulum",
    "lang_name": "English",
    "available_dates": "2027-01-02,2027-01-03,2027-01-04,2027-01-05,2027-01-06"
   }
